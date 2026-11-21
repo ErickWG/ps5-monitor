@@ -2,7 +2,7 @@ name: Monitor PS5
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # cada 10 minutos (GitHub puede retrasarlo)
+    - cron: "3,13,23,33,43,53 * * * *"   # cada 10 min, en minutos poco congestionados
   workflow_dispatch:       # boton "Run workflow" para probar a mano
 
 permissions:
