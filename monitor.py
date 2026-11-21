@@ -332,32 +332,60 @@ def send_telegram(cfg, text):
 
 
 def evaluate(item, hist, cfg):
-    """Alerta solo si el precio esta POR DEBAJO del tope (max_price, por defecto S/ 2500)."""
-    cap = cfg.get("max_price", 2500)
-    if item["price"] >= cap:
-        return None
-    reason = f"por debajo de tu tope de S/ {cap:,.0f}"
-    if hist:
-        base = statistics.median(hist)
-        drop = (base - item["price"]) / base * 100
-        if drop >= 1:
-            reason += f", {drop:.0f}% menos que su precio habitual (S/ {base:,.0f})"
-    return reason
+    """Alerta si (a) el precio esta bajo el tope (max_price) o (b) bajo respecto al ultimo precio visto.
+    hist = precios previos distintos, en orden. Solo se llama con productos que tienen stock."""
+    cap = cfg.get("max_price", 2900)
+    reasons = []
+    if item["price"] < cap:
+        reasons.append(f"por debajo de tu tope de S/ {cap:,.0f}")
+    if hist and item["price"] < hist[-1]:
+        drop = (hist[-1] - item["price"]) / hist[-1] * 100
+        if drop >= cfg.get("min_drop_percent", 1):
+            reasons.append(f"bajó {drop:.0f}% (antes S/ {hist[-1]:,.0f})")
+    return ", ".join(reasons) or None
+
+
+COUNTS = {}  # tienda -> cantidad de consolas con stock en esta ejecucion (None = fallo)
 
 
 def collect():
     items = []
     sources = [(n, (lambda n=n, b=b: fetch_vtex(n, b))) for n, b in VTEX.items()]
-    sources += [("Tailoy", fetch_tailoy), ("Mercado Libre", fetch_mercadolibre)]
+    sources.append(("Tailoy", fetch_tailoy))
+    if ML_PROFILE.exists():  # Mercado Libre solo corre donde hay sesion guardada (tu PC)
+        sources.append(("Mercado Libre", fetch_mercadolibre))
     for label, fn in sources:
         try:
             got = fn()
+            COUNTS[label] = len(got)
         except Exception as e:
             print(f"[!] {label}: {e}")
-            got = []
+            got, COUNTS[label] = [], None
         print(f"{label}: {len(got)} consolas con stock")
         items += got
     return items
+
+
+def heartbeat(cfg, state, items):
+    """Una vez por hora (hora de Lima) confirma por Telegram que el monitor sigue vivo y leyendo las tiendas."""
+    from datetime import timedelta, timezone
+    lima = datetime.now(timezone(timedelta(hours=-5)))
+    slot = lima.strftime("%Y-%m-%d %H")
+    if state.get("_heartbeat") == slot:
+        return
+    bad = [s for s, n in COUNTS.items() if not n]  # 0 o fallo: la tienda no devolvio nada
+    lines = [f"✅ Monitor PS5 OK - {lima.strftime('%H:%M')}" if not bad else f"⚠️ Monitor PS5 con avisos - {lima.strftime('%H:%M')}"]
+    lines.append(f"{len(items)} consolas con stock en {len(COUNTS) - len(bad)}/{len(COUNTS)} tiendas")
+    if items:
+        c = min(items, key=lambda x: x["price"])
+        lines.append(f"La más barata: S/ {c['price']:,.0f} ({c['store']})")
+    if bad:
+        lines.append("Sin consolas con stock (o sin respuesta): " + ", ".join(bad))
+    try:
+        send_telegram(cfg, "\n".join(lines))
+        state["_heartbeat"] = slot
+    except Exception as e:
+        print("[!] Telegram fallo (heartbeat):", e)
 
 
 def main():
@@ -414,9 +442,12 @@ def main():
             # Tailoy es prioritaria: avisa cuando aparece una consola con stock, aunque no baje del tope
             notify(rec, i, f"⭐ TAILOY: salió una PS5 con stock\n{i['title']}\n"
                            f"S/ {i['price']:,.0f}\n{i['url']}")
-        rec["prices"].append([now, i["price"]])
-        rec["prices"] = rec["prices"][-720:]  # ~30 dias de datos horarios
+        if not rec["prices"] or rec["prices"][-1][1] != i["price"]:  # solo guarda cuando el precio cambia
+            rec["prices"].append([now, i["price"]])
+        rec["prices"] = rec["prices"][-200:]
     state["_seen"] = [i["key"] for i in items]
+    if cfg.get("heartbeat", True):
+        heartbeat(cfg, state, items)
     HISTORY.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
