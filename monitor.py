@@ -1,0 +1,424 @@
+"""Monitor de precios de PS5 en Peru -> alerta por Telegram.
+
+Uso:
+  python monitor.py              # revisa precios, alerta si hay oferta
+  python monitor.py --list       # solo muestra lo encontrado (no guarda ni alerta)
+  python monitor.py --test       # manda un mensaje de prueba a Telegram
+  python monitor.py --login-ml   # una sola vez: inicia sesion en Mercado Libre
+Solo se consideran productos CON STOCK verificado.
+"""
+import json, re, statistics, sys, urllib.parse, urllib.request
+from datetime import datetime
+from pathlib import Path
+
+DIR = Path(__file__).parent
+HISTORY = DIR / "history.json"
+CONFIG = DIR / "config.json"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+
+MIN_PRICE = 1500  # descarta accesorios/juegos
+MUST_HAVE = re.compile(r"\b(ps5|playstation ?5)\b", re.I)
+IS_CONSOLE = re.compile(r"\bconsola\b|\bconsole\b|\bbundle\b|\bpack\b|\bslim\b|\bpro\b|\bdigital\b|\blectora\b", re.I)
+NOT_CONSOLE = re.compile(
+    r"mando|control(ador)?\b|dualsense|dualshock|cargador|estaci[oó]n|funda|"
+    r"audifono|auricular|headset|pulse|camara|c[aá]mara|base\b|soporte|"
+    r"juego\b|videojuego|disco\b|ssd|tarjeta|gift|membres|suscrip|case\b|"
+    r"skin|cable|hdmi|vr2?\b|portal|volante|stand\b|enfriador|cooler|"
+    r"bater[ií]a|repuesto|lector externo|accesorio",
+    re.I,
+)
+NO_STOCK = re.compile(r"agotado|sin stock|unavailable|no disponible|preventa|pre-venta|pausada", re.I)
+
+
+def load_config():
+    """config.json en tu PC; en GitHub Actions se usan variables de entorno (secretos)."""
+    import os
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8")) if CONFIG.exists() else {}
+    for env, key in (("TELEGRAM_TOKEN", "telegram_token"), ("TELEGRAM_CHAT_ID", "telegram_chat_id")):
+        if os.environ.get(env):
+            cfg[key] = os.environ[env]
+    if os.environ.get("MAX_PRICE"):
+        cfg["max_price"] = float(os.environ["MAX_PRICE"])
+    if not cfg.get("telegram_token") or not cfg.get("telegram_chat_id"):
+        sys.exit("Falta config.json o las variables TELEGRAM_TOKEN / TELEGRAM_CHAT_ID")
+    return cfg
+
+
+def http_text(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def is_console_title(title):
+    return bool(MUST_HAVE.search(title) and IS_CONSOLE.search(title) and not NOT_CONSOLE.search(title))
+
+
+# ---------------------------------------------------------------- tiendas VTEX
+VTEX = {
+    "Oechsle": "https://www.oechsle.pe",
+    "Plaza Vea": "https://www.plazavea.com.pe",
+    "Coolbox": "https://www.coolbox.pe",
+    "Promart": "https://www.promart.pe",
+    "Wong": "https://www.wong.pe",
+    "Metro": "https://www.metro.pe",
+}
+VTEX_QUERIES = ["consola ps5", "playstation 5", "ps5 pro", "ps5 slim"]
+
+
+def best_vtex_offer(p):
+    """Oferta mas barata con stock real entre TODOS los items/sellers."""
+    best = None
+    for it in p.get("items", []):
+        for sl in it.get("sellers", []):
+            o = sl.get("commertialOffer") or {}
+            if o.get("AvailableQuantity", 0) <= 0 or o.get("IsAvailable") is False:
+                continue
+            if (o.get("Price") or 0) < MIN_PRICE:
+                continue
+            if best is None or o["Price"] < best["Price"]:
+                best = o
+    return best
+
+
+def fetch_vtex(name, base):
+    found = {}
+    for q in VTEX_QUERIES:
+        url = f"{base}/api/catalog_system/pub/products/search?ft={urllib.parse.quote(q)}&_from=0&_to=49"
+        try:
+            products = json.loads(http_text(url))
+        except Exception as e:
+            print(f"[!] {name} ({q}): {e}")
+            continue
+        for p in products:
+            title = p.get("productName", "")
+            if not is_console_title(title):
+                continue
+            offer = best_vtex_offer(p)
+            if not offer:  # sin stock en todos los vendedores
+                continue
+            key = f"{name}:{p['productId']}"
+            found[key] = {"key": key, "store": name, "title": title, "price": float(offer["Price"]),
+                          "url": f"{base}/{p.get('linkText', '')}/p"}
+    return list(found.values())
+
+
+# ---------------------------------------------------------------- Tailoy (Magento)
+TAILOY = "https://www.tailoy.com.pe"
+
+
+def fetch_tailoy():
+    found = {}
+    for q in ["ps5", "playstation 5", "ps5 pro", "ps5 slim", "consola ps5"]:
+        url = f"{TAILOY}/catalogsearch/result/?q={urllib.parse.quote(q)}&product_list_limit=36"
+        try:
+            html = http_text(url)
+        except Exception as e:
+            print(f"[!] Tailoy ({q}): {e}")
+            continue
+        for card in re.findall(r'<li class="item product product-item".*?</li>', html, flags=re.S):
+            n = re.search(r'class="product-item-link"\s+href="([^"]+)"[^>]*>\s*([^<]*?)\s*<', card)
+            amt = re.search(r'data-price-amount="([\d.]+)"\s+data-price-type="finalPrice"', card)
+            if not (n and amt):
+                continue
+            link, title, price = n.group(1), re.sub(r"\s+", " ", n.group(2)), float(amt.group(1))
+            if not is_console_title(title) or price < MIN_PRICE:
+                continue
+            if "tocart-form" not in card or NO_STOCK.search(card):
+                continue
+            found[link] = {"link": link, "title": title, "price": price}
+    out = []
+    for f in found.values():  # 2da validacion de stock en la ficha del producto
+        try:
+            page = http_text(f["link"])
+        except Exception:
+            continue
+        if "product-addtocart-button" not in page or re.search(r'class="stock unavailable"|agotado', page, re.I):
+            continue
+        out.append({"key": f"Tailoy:{f['link']}", "store": "Tailoy", "title": f["title"],
+                    "price": f["price"], "url": f["link"]})
+    return out
+
+
+# ---------------------------------------------------------------- Mercado Libre (navegador con tu sesion)
+ML_PROFILE = DIR / "ml_profile"
+ML_SELLERS = re.compile(r"sony|play ?station|tai ?loy|unlimited ?games", re.I)
+ML_QUERIES = ["consola ps5", "ps5 pro", "ps5 slim", "playstation 5", "ps5 tailoy", "ps5 unlimited games"]
+
+
+def ml_context(p, hidden):
+    """Usa el Chrome instalado (no el Chromium de Playwright) y oculta la marca de automatizacion."""
+    # ML bloquea el modo headless, asi que se usa ventana real, movida fuera de la pantalla
+    args = ["--disable-blink-features=AutomationControlled"]
+    if hidden:
+        args += ["--window-position=-3000,-3000", "--window-size=1280,900"]
+    kw = dict(headless=False, locale="es-PE", ignore_default_args=["--enable-automation"], args=args)
+    try:
+        return p.chromium.launch_persistent_context(str(ML_PROFILE), channel="chrome", **kw)
+    except Exception:
+        return p.chromium.launch_persistent_context(str(ML_PROFILE), **kw)
+
+
+def ml_login():
+    """Abre Chrome NORMAL (sin automatizacion, para que reCAPTCHA funcione) con el perfil del monitor."""
+    import os, subprocess
+    cands = [os.environ.get(v, "") + r"\Google\Chrome\Application\chrome.exe"
+             for v in ("PROGRAMFILES", "PROGRAMFILES(X86)", "LOCALAPPDATA")]
+    chrome = next((c for c in cands if Path(c).exists()), None)
+    if not chrome:
+        sys.exit("No encontre Chrome instalado")
+    ML_PROFILE.mkdir(exist_ok=True)
+    subprocess.Popen([chrome, f"--user-data-dir={ML_PROFILE}", "--no-first-run",
+                      "https://www.mercadolibre.com.pe/login"])
+    print("1) Inicia sesion en Mercado Libre en la ventana de Chrome que se abrio.")
+    print("2) Cuando veas tu cuenta, CIERRA esa ventana de Chrome por completo.")
+    input("3) Presiona Enter aqui... ")
+
+
+JS_CARDS = """() => [...document.querySelectorAll('li.ui-search-layout__item, div.poly-card')].map(c => ({
+  text: c.innerText,
+  href: (c.querySelector('a.poly-component__title, a.ui-search-link, a') || {}).href || '',
+  title: (c.querySelector('.poly-component__title, .ui-search-item__title, h2, h3') || {}).innerText || '',
+  price: (c.querySelector('.poly-price__current .andes-money-amount__fraction')
+       || c.querySelector('.andes-money-amount:not(.andes-money-amount--previous) .andes-money-amount__fraction') || {}).innerText || '',
+  seller: (c.querySelector('.poly-component__seller, .ui-search-official-store-label, .poly-component__official-store') || {}).innerText || ''
+}))"""
+
+
+SELLER_RE = re.compile(r"(?:^|\n)\s*(?:Vendido por|Tienda oficial(?: de)?|Por)\s*:?\s*\n?\s*([^\n]{2,60})", re.I)
+
+
+def ml_seller(c):
+    """Nombre del vendedor segun la tarjeta (campo propio o linea 'Por X'). Nunca el titulo."""
+    if c["seller"].strip():
+        return c["seller"]
+    m = SELLER_RE.search(c["text"])
+    return m.group(1) if m else ""
+
+
+JS_PDP = """() => {
+  const t = s => [...document.querySelectorAll(s)].slice(0, 4).map(e => e.innerText).join(' | ');
+  // precio ACTUAL (no el tachado): meta de la ficha > segunda linea sin 'previous' > cualquiera sin 'previous'
+  const meta = document.querySelector('meta[itemprop="price"]');
+  const el = document.querySelector('.ui-pdp-price__second-line .andes-money-amount:not(.andes-money-amount--previous) .andes-money-amount__fraction')
+          || document.querySelector('.ui-pdp-price .andes-money-amount:not(.andes-money-amount--previous) .andes-money-amount__fraction');
+  return {
+    seller: t('.ui-pdp-seller__header, .ui-pdp-seller__header__title, .ui-pdp-seller__link-trigger, .ui-vpp-official-store-label'),
+    meta: meta ? meta.content : '',
+    price: el ? el.innerText : '',
+    body: document.body.innerText
+  };
+}"""
+
+
+def ml_check_page(pg, link):
+    """Abre la publicacion y devuelve vendedor, precio y si hay stock (o None si no cargo)."""
+    try:
+        pg.goto(link, wait_until="domcontentloaded", timeout=30000)
+        pg.wait_for_timeout(2000)
+        d = pg.evaluate(JS_PDP)
+    except Exception as e:
+        print(f"[!] ML ficha: {e}")
+        return None
+    body = d["body"]
+    seller = d["seller"].strip()
+    if not seller:  # plan B: texto "Vendido por X" en la ficha
+        m = SELLER_RE.search(body)
+        seller = m.group(1) if m else ""
+    paused = re.search(r"publicaci[oó]n pausada|sin stock|agotado|no est[aá] disponible|finalizada", body, re.I)
+    can_buy = re.search(r"comprar ahora|agregar al carrito", body, re.I)
+    try:  # meta trae "2899" o "2899.00"; el texto visible trae "2.899" (punto de miles)
+        price = float(d["meta"]) if d["meta"] else float(re.sub(r"[^\d]", "", d["price"]) or 0)
+    except ValueError:
+        price = float(re.sub(r"[^\d]", "", d["price"]) or 0)
+    return {"seller": seller[:80], "price": price, "in_stock": bool(can_buy and not paused)}
+
+
+def debug_ml():
+    """Muestra que ve el script en Mercado Libre (para diagnosticar)."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        show = "--show" in sys.argv
+        ctx = ml_context(p, hidden=not show)
+        pg = ctx.new_page()
+        pg.goto("https://listado.mercadolibre.com.pe/consola-ps5", wait_until="load", timeout=60000)
+        pg.wait_for_timeout(8000)
+        pg.screenshot(path=str(DIR / "debug_ml.png"))
+        txt = re.sub(r"\s+", " ", pg.inner_text("body"))[:300]
+        print("Modo:", "VISIBLE" if show else "oculto")
+        print("Texto de la pagina:", repr(txt))
+        print("URL final:", pg.url)
+        print("Titulo:", pg.title())
+        print("Sesion iniciada (cookie):", any(c["name"] in ("orguseridp", "orgnickp", "ssid") for c in ctx.cookies()))
+        cards = pg.evaluate(JS_CARDS)
+        print("Tarjetas encontradas:", len(cards))
+        from collections import Counter
+        print("\nVENDEDORES en las", len(cards), "tarjetas:")
+        for name, n in Counter(ml_seller(c).strip() or "(sin vendedor visible)" for c in cards).most_common():
+            print(f"  {n:3d}  {name}  {'<-- PERMITIDO' if ML_SELLERS.search(name) else ''}")
+        print("\nPERMITIDOS (consolas con vendedor valido):")
+        for c in cards:
+            sv = ml_seller(c)
+            if ML_SELLERS.search(sv) and is_console_title(c["title"]):
+                print(f"  S/ {c['price']:>6} | {sv.strip():<12} | {re.sub(chr(10), ' ', c['title'])[:70]}")
+        ctx.close()
+
+
+def fetch_mercadolibre():
+    if not ML_PROFILE.exists():
+        print("Mercado Libre: omitido (corre una vez: python monitor.py --login-ml)")
+        return []
+    from playwright.sync_api import sync_playwright
+    cap = load_config().get("max_price", 2500)
+    cands = {}
+    with sync_playwright() as p:
+        ctx = ml_context(p, hidden=True)
+        pg = ctx.new_page()
+        for q in ML_QUERIES:
+            try:
+                pg.goto("https://listado.mercadolibre.com.pe/" + urllib.parse.quote(q.replace(" ", "-")),
+                        wait_until="domcontentloaded", timeout=45000)
+                pg.wait_for_timeout(2500)
+                if "account-verification" in pg.url:
+                    print("[!] Mercado Libre pide verificacion: corre python monitor.py --login-ml de nuevo")
+                    break
+                cards = pg.evaluate(JS_CARDS)
+            except Exception as e:
+                print(f"[!] ML ({q}): {e}")
+                continue
+            for c in cards:
+                title = re.sub(r"\s+", " ", c["title"]).strip()
+                price = float(re.sub(r"[^\d]", "", c["price"]) or 0)
+                if not is_console_title(title) or price < MIN_PRICE:
+                    continue
+                seller = ml_seller(c).strip()
+                if seller and not ML_SELLERS.search(seller):  # vendedor visible y no permitido
+                    continue
+                if not seller and price >= cap:  # vendedor oculto: solo vale la pena abrirla si podria alertar
+                    continue
+                cands[c["href"].split("#")[0].split("?")[0]] = {"title": title, "price": price}
+        out = []
+        for link, c in list(cands.items())[:12]:  # validar stock, vendedor y precio en la ficha
+            r = ml_check_page(pg, link)
+            if not r or not r["in_stock"] or not ML_SELLERS.search(r["seller"]):
+                continue
+            out.append({"key": f"ML:{link}", "store": "Mercado Libre", "title": c["title"],
+                        "price": r["price"] or c["price"], "url": link})
+        ctx.close()
+    return out
+
+
+def check_ml_url(url):
+    """python monitor.py --check-ml <link>: muestra que detecta el script en una publicacion concreta."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        ctx = ml_context(p, hidden="--show" not in sys.argv)
+        r = ml_check_page(ctx.new_page(), url)
+        ctx.close()
+    print(r)
+    if r:
+        print("Vendedor permitido:", bool(ML_SELLERS.search(r["seller"])), "| Con stock:", r["in_stock"],
+              "| Precio:", r["price"])
+
+
+# ---------------------------------------------------------------- alertas
+def send_telegram(cfg, text):
+    url = f"https://api.telegram.org/bot{cfg['telegram_token']}/sendMessage"
+    data = urllib.parse.urlencode({
+        "chat_id": cfg["telegram_chat_id"], "text": text, "disable_web_page_preview": "true",
+    }).encode()
+    with urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=20) as r:
+        return json.loads(r.read())
+
+
+def evaluate(item, hist, cfg):
+    """Alerta solo si el precio esta POR DEBAJO del tope (max_price, por defecto S/ 2500)."""
+    cap = cfg.get("max_price", 2500)
+    if item["price"] >= cap:
+        return None
+    reason = f"por debajo de tu tope de S/ {cap:,.0f}"
+    if hist:
+        base = statistics.median(hist)
+        drop = (base - item["price"]) / base * 100
+        if drop >= 1:
+            reason += f", {drop:.0f}% menos que su precio habitual (S/ {base:,.0f})"
+    return reason
+
+
+def collect():
+    items = []
+    sources = [(n, (lambda n=n, b=b: fetch_vtex(n, b))) for n, b in VTEX.items()]
+    sources += [("Tailoy", fetch_tailoy), ("Mercado Libre", fetch_mercadolibre)]
+    for label, fn in sources:
+        try:
+            got = fn()
+        except Exception as e:
+            print(f"[!] {label}: {e}")
+            got = []
+        print(f"{label}: {len(got)} consolas con stock")
+        items += got
+    return items
+
+
+def main():
+    args = set(sys.argv[1:])
+    if "--login-ml" in args:
+        return ml_login()
+    if "--debug-ml" in args:
+        return debug_ml()
+    if "--check-ml" in args:
+        return check_ml_url(next(a for a in sys.argv[1:] if a.startswith("http")))
+    cfg = load_config()
+    if "--test" in args:
+        print(send_telegram(cfg, "Monitor PS5 funcionando OK"))
+        return
+
+    if "--simulate" in args:  # prueba de alerta: finge que la consola mas barata bajo 15%
+        items = [i for i in collect()]
+        if not items:
+            return print("No se encontraron consolas con stock")
+        i = min(items, key=lambda x: x["price"])
+        fake = [i["price"] / 0.85] * 3
+        reason = evaluate(i, fake, cfg)
+        send_telegram(cfg, f"🧪 PRUEBA (simulada) - {i['store']}\n{i['title']}\n"
+                           f"S/ {i['price']:,.0f} ({reason}) - con stock\n{i['url']}")
+        return print("Alerta de prueba enviada, no se guardo nada.")
+
+    items = collect()
+    if "--list" in args:
+        for i in sorted(items, key=lambda x: x["price"]):
+            print(f"S/ {i['price']:>8,.0f}  {i['store']:<13} {i['title']}")
+        return
+
+    state = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {}
+    seen_before = set(state.get("_seen", []))
+    now = datetime.now().isoformat(timespec="minutes")
+
+    def notify(rec, i, msg):
+        try:
+            send_telegram(cfg, msg)
+            rec["last_alert"] = i["price"]
+            print("ALERTA:", msg.replace(chr(10), " | "))
+        except Exception as e:
+            print("[!] Telegram fallo:", e)
+
+    for i in items:
+        rec = state.setdefault(i["key"], {"title": i["title"], "prices": [], "last_alert": None})
+        prev = [p for _, p in rec["prices"]]
+        reason = evaluate(i, prev, cfg)
+        if reason and rec["last_alert"] != i["price"]:  # no repetir mismo precio
+            notify(rec, i, f"🎮 OFERTA PS5 - {i['store']}\n{i['title']}\n"
+                           f"S/ {i['price']:,.0f} ({reason}) - con stock\n{i['url']}")
+        elif (i["store"] == "Tailoy" and cfg.get("tailoy_aviso", True)
+              and i["key"] not in seen_before and rec["last_alert"] != i["price"]):
+            # Tailoy es prioritaria: avisa cuando aparece una consola con stock, aunque no baje del tope
+            notify(rec, i, f"⭐ TAILOY: salió una PS5 con stock\n{i['title']}\n"
+                           f"S/ {i['price']:,.0f}\n{i['url']}")
+        rec["prices"].append([now, i["price"]])
+        rec["prices"] = rec["prices"][-720:]  # ~30 dias de datos horarios
+    state["_seen"] = [i["key"] for i in items]
+    HISTORY.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

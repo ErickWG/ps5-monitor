@@ -1,0 +1,6 @@
+{
+  "telegram_token": "123456:ABC...token-de-BotFather",
+  "telegram_chat_id": "tu-chat-id",
+  "max_price": 2900,
+  "tailoy_aviso": true
+}
