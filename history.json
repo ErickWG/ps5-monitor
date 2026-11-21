@@ -117,9 +117,13 @@
    [
     "2026-11-21T17:14",
     3144.0
+   ],
+   [
+    "2026-11-21T19:55",
+    3099.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 3099.0
  },
  "Oechsle:1001861652": {
   "title": "Consola Ps5 Slim Lectora de Discos + Mortal Kombat 1 + Street Fighter 6 + Dragon Ball Z Kakarot",
@@ -495,9 +499,13 @@
    [
     "2026-11-21T17:14",
     3144.0
+   ],
+   [
+    "2026-11-21T19:55",
+    3099.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 3099.0
  },
  "Promart:1001514357": {
   "title": "Consola Playstation 5 Slim Lectora de Discos + Spiderman Miles Morales Ultimate",
@@ -765,5 +773,5 @@
   "Tailoy:https://www.tailoy.com.pe/ps5-consola-standard-bundle-2-astro-bot-gran-turismo-7-110798.html",
   "Tailoy:https://www.tailoy.com.pe/ps5-consola-digital-bundle-astro-bot-gran-turismo-7-825gb-105207.html"
  ],
- "_heartbeat": "2026-11-21 12"
+ "_heartbeat": "2026-11-21 14"
 }
