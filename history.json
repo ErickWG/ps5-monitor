@@ -802,6 +802,7 @@
   "Plaza Vea:102156109",
   "Plaza Vea:101713495",
   "Plaza Vea:102156068",
+  "Plaza Vea:101784987",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1000524588",
@@ -824,5 +825,15 @@
   "Metro:1087880",
   "Tailoy:https://www.tailoy.com.pe/ps5-consola-standard-bundle-2-astro-bot-gran-turismo-7-110798.html"
  ],
- "_heartbeat": "2026-11-23 12"
+ "_heartbeat": "2026-11-23 12",
+ "Plaza Vea:101784987": {
+  "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
+  "prices": [
+   [
+    "2026-11-23T17:10",
+    3499.0
+   ]
+  ],
+  "last_alert": null
+ }
 }
