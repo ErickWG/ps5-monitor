@@ -197,6 +197,10 @@
    [
     "2026-11-21T17:14",
     4899.0
+   ],
+   [
+    "2026-11-23T17:20",
+    5099.0
    ]
   ],
   "last_alert": null
@@ -253,6 +257,10 @@
    [
     "2026-11-21T17:14",
     4899.0
+   ],
+   [
+    "2026-11-23T17:20",
+    5099.0
    ]
   ],
   "last_alert": null
@@ -802,6 +810,7 @@
   "Plaza Vea:102156109",
   "Plaza Vea:101713495",
   "Plaza Vea:102156068",
+  "Plaza Vea:101747826",
   "Plaza Vea:101784987",
   "Coolbox:100442479",
   "Coolbox:100427565",
@@ -832,6 +841,16 @@
    [
     "2026-11-23T17:10",
     3499.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Plaza Vea:101747826": {
+  "title": "Consola Sony PlayStation 5 Slim Blanco 4K 825 GB Digital",
+  "prices": [
+   [
+    "2026-11-23T17:20",
+    3199.0
    ]
   ],
   "last_alert": null
