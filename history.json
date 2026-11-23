@@ -788,6 +788,7 @@
  "_seen": [
   "Oechsle:3011843",
   "Oechsle:3011841",
+  "Oechsle:1001406823",
   "Oechsle:1002027767",
   "Oechsle:1002025318",
   "Oechsle:1001470971",
@@ -796,10 +797,12 @@
   "Oechsle:1001665111",
   "Oechsle:1001861652",
   "Oechsle:1001338259",
+  "Oechsle:1001460246",
   "Oechsle:1001861651",
   "Oechsle:1001406839",
   "Plaza Vea:101742680",
   "Plaza Vea:101742681",
+  "Plaza Vea:101747826",
   "Plaza Vea:100965372",
   "Plaza Vea:101747853",
   "Plaza Vea:101791988",
@@ -808,10 +811,9 @@
   "Plaza Vea:102189079",
   "Plaza Vea:102156079",
   "Plaza Vea:102156109",
-  "Plaza Vea:101713495",
-  "Plaza Vea:102156068",
-  "Plaza Vea:101747826",
   "Plaza Vea:101784987",
+  "Plaza Vea:102156068",
+  "Plaza Vea:101713495",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1000524588",
@@ -823,11 +825,12 @@
   "Promart:1001295145",
   "Promart:1001390200",
   "Promart:1001514357",
+  "Promart:1001266520",
+  "Promart:1001288353",
   "Promart:1001514410",
   "Promart:1001514361",
   "Promart:1001635820",
   "Promart:1001636325",
-  "Promart:1001514358",
   "Wong:1089711",
   "Wong:1095331",
   "Metro:1082705",
@@ -851,6 +854,46 @@
    [
     "2026-11-23T17:20",
     3199.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Oechsle:1001406823": {
+  "title": "Consola Sony PlayStation 5 Slim Blanco 4K 825 GB Digital",
+  "prices": [
+   [
+    "2026-11-23T17:30",
+    3199.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Oechsle:1001460246": {
+  "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
+  "prices": [
+   [
+    "2026-11-23T17:30",
+    3499.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Promart:1001266520": {
+  "title": "Consola Sony PlayStation 5 Slim Blanco 4K  825 GB Digital",
+  "prices": [
+   [
+    "2026-11-23T17:30",
+    3199.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Promart:1001288353": {
+  "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
+  "prices": [
+   [
+    "2026-11-23T17:30",
+    3499.0
    ]
   ],
   "last_alert": null
