@@ -808,6 +808,7 @@
   "Oechsle:1001861652",
   "Oechsle:1001338259",
   "Oechsle:1001460246",
+  "Oechsle:1002072263",
   "Oechsle:1001861651",
   "Oechsle:1001406839",
   "Plaza Vea:101742680",
@@ -899,6 +900,16 @@
    [
     "2026-11-23T17:30",
     3499.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Oechsle:1002072263": {
+  "title": "Consola PlayStation 5 Slim Lectora de Discos - Grand Theft Auto VI GTA 6",
+  "prices": [
+   [
+    "2026-11-25T15:40",
+    3209.0
    ]
   ],
   "last_alert": null
