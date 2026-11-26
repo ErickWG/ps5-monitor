@@ -849,18 +849,19 @@
   "Oechsle:1001861651",
   "Oechsle:1001406839",
   "Oechsle:1000783003",
+  "Plaza Vea:100965372",
   "Plaza Vea:101742680",
   "Plaza Vea:101742681",
   "Plaza Vea:101747826",
-  "Plaza Vea:100965372",
-  "Plaza Vea:101747853",
   "Plaza Vea:101798975",
   "Plaza Vea:102189079",
+  "Plaza Vea:101747853",
   "Plaza Vea:102156079",
   "Plaza Vea:102156109",
   "Plaza Vea:101784987",
   "Plaza Vea:102156068",
   "Plaza Vea:101713495",
+  "Plaza Vea:102463139",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1000524588",
@@ -1792,5 +1793,15 @@
    ]
   ],
   "last_alert": 2799.0
+ },
+ "Plaza Vea:102463139": {
+  "title": "Consola PlayStation 5 Slim Lectora de Discos - Grand Theft Auto VI",
+  "prices": [
+   [
+    "2026-11-26T22:10",
+    3199.0
+   ]
+  ],
+  "last_alert": null
  }
 }
