@@ -26,6 +26,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MAX_PRICE: ${{ vars.MAX_PRICE }}
+          DISABLED_STORES: ${{ vars.DISABLED_STORES }}
         run: python monitor.py
       - name: Guardar historial
         run: |

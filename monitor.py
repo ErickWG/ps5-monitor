@@ -463,6 +463,12 @@ def collect():
     sources += [(n, (lambda n=n, u=u: fetch_falabella(n, u))) for n, u in FALA.items()]
     if ML_PROFILE.exists():  # Mercado Libre solo corre donde hay sesion guardada (tu PC)
         sources.append(("Mercado Libre", fetch_mercadolibre))
+    import os
+    off = {s.strip() for s in os.environ.get("DISABLED_STORES", "").split(",") if s.strip()}
+    if off:  # tiendas que bloquean a GitHub (se revisan solo desde tu PC)
+        print("Omitidas en este entorno:", ", ".join(sorted(off)))
+        sources = [s for s in sources if s[0] not in off]
+
     def run(src):
         label, fn = src
         try:
@@ -554,7 +560,7 @@ def main():
             notify(rec, i, f"🎮 OFERTA PS5 - {i['store']}\n{i['title']}\n"
                            f"S/ {i['price']:,.0f} ({reason}) - con stock\n"
                            + (f"{i['extra']}\n" if i.get("extra") else "") + f"{i['url']}")
-        elif (i["store"] == "Tailoy" and cfg.get("tailoy_aviso", True)
+        elif (i["store"] == "Tailoy" and cfg.get("tailoy_aviso", False)
               and i["key"] not in seen_before and rec["last_alert"] != i["price"]):
             # Tailoy es prioritaria: avisa cuando aparece una consola con stock, aunque no baje del tope
             notify(rec, i, f"⭐ TAILOY: salió una PS5 con stock\n{i['title']}\n"
