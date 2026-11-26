@@ -17,7 +17,7 @@ CONFIG = DIR / "config.json"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 
 MIN_PRICE = 1500  # descarta accesorios/juegos
-MUST_HAVE = re.compile(r"\b(ps5|playstation ?5)\b", re.I)
+MUST_HAVE = re.compile(r"\b(ps5|play ?station ?5)\b", re.I)
 IS_CONSOLE = re.compile(r"\bconsola\b|\bconsole\b|\bbundle\b|\bpack\b|\bslim\b|\bpro\b|\bdigital\b|\blectora\b", re.I)
 NOT_CONSOLE = re.compile(
     r"mando|control(ador)?\b|dualsense|dualshock|cargador|estaci[oó]n|funda|"
@@ -62,6 +62,7 @@ VTEX = {
     "Promart": "https://www.promart.pe",
     "Wong": "https://www.wong.pe",
     "Metro": "https://www.metro.pe",
+    "Shopstar": "https://www.shopstar.pe",
 }
 VTEX_QUERIES = ["consola ps5", "playstation 5", "ps5 pro", "ps5 slim"]
 
@@ -107,24 +108,52 @@ def fetch_vtex(name, base):
 TAILOY = "https://www.tailoy.com.pe"
 
 
-def fetch_tailoy():
+MAGENTO = {  # tienda -> web base
+    "Tailoy": TAILOY,
+    "Hiraoka": "https://www.hiraoka.com.pe",
+    "La Curacao": "https://www.lacuracao.pe",
+    "Efe": "https://www.efe.com.pe",
+}
+MAGENTO_QUERIES = ["ps5", "playstation 5", "consola ps5", "ps5 pro", "ps5 slim"]
+
+
+def magento_cards(html):
+    """Tarjetas de producto de una busqueda Magento: (link, titulo, precio_final, html_de_la_tarjeta)."""
+    out = []
+    for card in re.split(r'(?=<li class="item product product-item)', html)[1:]:
+        tag = re.search(r'<a\b[^>]*class="[^"]*product-item-link[^"]*"[^>]*>', card)
+        if not tag:
+            continue
+        href = re.search(r'href="([^"]+)"', tag.group(0))
+        title = re.sub(r"<[^>]+>|\s+", " ", card[tag.end():card.find("</a>", tag.end())]).strip()
+        if len(title) < 20:  # algunas tiendas (Hiraoka) ponen solo la marca; el nombre real va en el alt de la imagen
+            import html as _html
+            alt = re.search(r'<img\b[^>]*\balt="([^"]{10,})"', card)
+            if alt:
+                title = re.sub(r"\s+", " ", _html.unescape(alt.group(1))).strip()
+        prices = []
+        for t in re.findall(r'<[^>]*data-price-type="finalPrice"[^>]*>', card):
+            a = re.search(r'data-price-amount="([\d.]+)"', t)
+            if a:
+                prices.append(float(a.group(1)))
+        if href and title and prices:
+            out.append((href.group(1), title, min(prices), card))
+    return out
+
+
+def fetch_magento(name, base):
     found = {}
-    for q in ["ps5", "playstation 5", "ps5 pro", "ps5 slim", "consola ps5"]:
-        url = f"{TAILOY}/catalogsearch/result/?q={urllib.parse.quote(q)}&product_list_limit=36"
+    for q in MAGENTO_QUERIES:
+        url = f"{base}/catalogsearch/result/?q={urllib.parse.quote(q)}&product_list_limit=36"
         try:
             html = http_text(url)
         except Exception as e:
-            print(f"[!] Tailoy ({q}): {e}")
+            print(f"[!] {name} ({q}): {e}")
             continue
-        for card in re.findall(r'<li class="item product product-item".*?</li>', html, flags=re.S):
-            n = re.search(r'class="product-item-link"\s+href="([^"]+)"[^>]*>\s*([^<]*?)\s*<', card)
-            amt = re.search(r'data-price-amount="([\d.]+)"\s+data-price-type="finalPrice"', card)
-            if not (n and amt):
-                continue
-            link, title, price = n.group(1), re.sub(r"\s+", " ", n.group(2)), float(amt.group(1))
+        for link, title, price, card in magento_cards(html):
             if not is_console_title(title) or price < MIN_PRICE:
                 continue
-            if "tocart-form" not in card or NO_STOCK.search(card):
+            if "tocart" not in card or NO_STOCK.search(card):
                 continue
             found[link] = {"link": link, "title": title, "price": price}
     out = []
@@ -133,10 +162,89 @@ def fetch_tailoy():
             page = http_text(f["link"])
         except Exception:
             continue
-        if "product-addtocart-button" not in page or re.search(r'class="stock unavailable"|agotado', page, re.I):
+        if "product-addtocart-button" not in page or re.search(r'class="stock unavailable"|agotado|sin stock', page, re.I):
             continue
-        out.append({"key": f"Tailoy:{f['link']}", "store": "Tailoy", "title": f["title"],
+        out.append({"key": f"{name}:{f['link']}", "store": name, "title": f["title"],
                     "price": f["price"], "url": f["link"]})
+    return out
+
+
+def fetch_tailoy():
+    return fetch_magento("Tailoy", TAILOY)
+
+
+# ---------------------------------------------------------------- Falabella y Tottus (misma plataforma)
+FALA = {
+    "Falabella": "https://www.falabella.com.pe/falabella-pe/search?Ntt=",
+    "Tottus": "https://tottus.falabella.com.pe/tottus-pe/search?Ntt=",
+}
+FALA_QUERIES = ["consola ps5", "ps5 pro", "playstation 5", "ps5 slim"]
+
+
+def next_data(html):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    return json.loads(m.group(1)) if m else None
+
+
+def find_results(o):
+    if isinstance(o, dict):
+        r = o.get("results")
+        if isinstance(r, list) and r and isinstance(r[0], dict) and "displayName" in r[0]:
+            return r
+        for v in o.values():
+            x = find_results(v)
+            if x:
+                return x
+    elif isinstance(o, list):
+        for v in o:
+            x = find_results(v)
+            if x:
+                return x
+    return None
+
+
+def money(s):
+    return float(re.sub(r"[^\d.]", "", str(s).replace(",", "")) or 0)
+
+
+def fetch_falabella(name, search_url):
+    """Precio = el publico (evento/internet), NO el tachado ni el exclusivo de tarjeta CMR; este va aparte."""
+    found = {}
+    for q in FALA_QUERIES:
+        try:
+            res = find_results(next_data(http_text(search_url + urllib.parse.quote_plus(q), timeout=40)) or {}) or []
+        except Exception as e:
+            print(f"[!] {name} ({q}): {e}")
+            continue
+        for p in res:
+            title = p.get("displayName", "")
+            if not is_console_title(title):
+                continue
+            public, cmr = [], None
+            for pr in p.get("prices", []):
+                v = money((pr.get("price") or ["0"])[0])
+                if pr.get("crossed") or v <= 0:
+                    continue
+                if pr.get("type") == "cmrPrice":
+                    cmr = v
+                else:
+                    public.append(v)
+            if not public or min(public) < MIN_PRICE:
+                continue
+            found[p["url"]] = {"title": title, "price": min(public), "cmr": cmr, "seller": p.get("sellerName", "")}
+    out = []
+    for url, f in found.items():  # validar stock en la ficha (isPurchaseable)
+        try:
+            page = http_text(url, timeout=40)
+        except Exception:
+            continue
+        if '"isPurchaseable":true' not in page.replace(" ", ""):
+            continue
+        extra = f"Vendedor: {f['seller']}" if f["seller"] else ""
+        if f["cmr"] and f["cmr"] < f["price"]:
+            extra += f"{' | ' if extra else ''}Con tarjeta CMR: S/ {f['cmr']:,.0f}"
+        out.append({"key": f"{name}:{url}", "store": name, "title": f["title"], "price": f["price"],
+                    "url": url, "extra": extra})
     return out
 
 
@@ -351,16 +459,24 @@ COUNTS = {}  # tienda -> cantidad de consolas con stock en esta ejecucion (None 
 def collect():
     items = []
     sources = [(n, (lambda n=n, b=b: fetch_vtex(n, b))) for n, b in VTEX.items()]
-    sources.append(("Tailoy", fetch_tailoy))
+    sources += [(n, (lambda n=n, b=b: fetch_magento(n, b))) for n, b in MAGENTO.items()]
+    sources += [(n, (lambda n=n, u=u: fetch_falabella(n, u))) for n, u in FALA.items()]
     if ML_PROFILE.exists():  # Mercado Libre solo corre donde hay sesion guardada (tu PC)
         sources.append(("Mercado Libre", fetch_mercadolibre))
-    for label, fn in sources:
+    def run(src):
+        label, fn = src
         try:
-            got = fn()
-            COUNTS[label] = len(got)
+            return label, fn(), None
         except Exception as e:
-            print(f"[!] {label}: {e}")
-            got, COUNTS[label] = [], None
+            return label, [], e
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=len(sources)) as ex:  # todas las tiendas a la vez
+        results = list(ex.map(run, sources))
+    for label, got, err in results:
+        if err:
+            print(f"[!] {label}: {err}")
+        COUNTS[label] = None if err else len(got)
         print(f"{label}: {len(got)} consolas con stock")
         items += got
     return items
@@ -436,7 +552,8 @@ def main():
         reason = evaluate(i, prev, cfg)
         if reason and rec["last_alert"] != i["price"]:  # no repetir mismo precio
             notify(rec, i, f"🎮 OFERTA PS5 - {i['store']}\n{i['title']}\n"
-                           f"S/ {i['price']:,.0f} ({reason}) - con stock\n{i['url']}")
+                           f"S/ {i['price']:,.0f} ({reason}) - con stock\n"
+                           + (f"{i['extra']}\n" if i.get("extra") else "") + f"{i['url']}")
         elif (i["store"] == "Tailoy" and cfg.get("tailoy_aviso", True)
               and i["key"] not in seen_before and rec["last_alert"] != i["price"]):
             # Tailoy es prioritaria: avisa cuando aparece una consola con stock, aunque no baje del tope
