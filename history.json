@@ -775,9 +775,13 @@
    [
     "2026-11-21T17:14",
     2899.0
+   ],
+   [
+    "2026-11-26T16:50",
+    2599.0
    ]
   ],
-  "last_alert": 2899.0
+  "last_alert": 2599.0
  },
  "ML:https://www.mercadolibre.com.pe/consola-playstation-5-slim-1-tb-con-lectora-blanco-playstation-blanconegro/p/MPE54522975": {
   "title": "Consola Playstation 5 Slim 1 Tb con lectora Blanco Playstation Blanco/negro",
@@ -872,7 +876,8 @@
   "Promart:1001636325",
   "Promart:1001514358",
   "Wong:1095331",
-  "Metro:1087880"
+  "Metro:1087880",
+  "Tailoy:https://www.tailoy.com.pe/ps5-consola-digital-bundle-astro-bot-gran-turismo-7-825gb-105207.html"
  ],
  "_heartbeat": "2026-11-26 11",
  "Plaza Vea:101784987": {
