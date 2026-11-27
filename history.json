@@ -91,6 +91,10 @@
    [
     "2026-11-26T13:51",
     3199.0
+   ],
+   [
+    "2026-11-27T20:00",
+    3399.0
    ]
   ],
   "last_alert": 3199.0
@@ -915,8 +919,8 @@
   "Shopstar:16664268",
   "Shopstar:1626627",
   "Shopstar:16664307",
-  "Tailoy:https://www.tailoy.com.pe/consola-ps5-hw-pro-7020-digital-91238.html",
   "Tailoy:https://www.tailoy.com.pe/ps5-consola-digital-bundle-astro-bot-gran-turismo-7-825gb-105207.html",
+  "Tailoy:https://www.tailoy.com.pe/consola-ps5-hw-pro-7020-digital-91238.html",
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-digital-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-standard-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Hiraoka:https://hiraoka.com.pe/consola-ps5-pro-digital-2tb",
@@ -955,7 +959,7 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/128750699/Consola-Playstation-5-Slim-Lectora-de-Discos-+-Resident-Evil-4-Remake",
   "Tottus:https://tottus.falabella.com.pe/tottus-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam?exp=tottus"
  ],
- "_heartbeat": "2026-11-27 14",
+ "_heartbeat": "2026-11-27 15",
  "Plaza Vea:101784987": {
   "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
   "prices": [
@@ -1030,6 +1034,10 @@
    [
     "2026-11-26T13:30",
     3199.0
+   ],
+   [
+    "2026-11-27T20:00",
+    3399.0
    ]
   ],
   "last_alert": 3199.0
@@ -1050,6 +1058,10 @@
    [
     "2026-11-26T17:33",
     2929.0
+   ],
+   [
+    "2026-11-27T20:00",
+    3099.0
    ]
   ],
   "last_alert": null
