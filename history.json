@@ -866,8 +866,8 @@
   "Coolbox:100427565",
   "Promart:1000524588",
   "Promart:1001514363",
-  "Promart:1001295144",
   "Promart:1001366526",
+  "Promart:1001295144",
   "Promart:1001366525",
   "Promart:1001295145",
   "Promart:1001277674",
@@ -884,24 +884,24 @@
   "Shopstar:1458662",
   "Shopstar:1632281",
   "Shopstar:1626685",
-  "Shopstar:1650494",
   "Shopstar:1626728",
   "Shopstar:1626706",
-  "Shopstar:1626651",
   "Shopstar:1650600",
   "Shopstar:1626742",
-  "Shopstar:1650273",
+  "Shopstar:1650494",
   "Shopstar:1650656",
   "Shopstar:1626734",
   "Shopstar:1626679",
   "Shopstar:1626639",
-  "Shopstar:1650438",
+  "Shopstar:1626651",
   "Shopstar:1626712",
   "Shopstar:1626675",
   "Shopstar:1626641",
+  "Shopstar:1650273",
   "Shopstar:1626624",
-  "Shopstar:1626751",
+  "Shopstar:1650438",
   "Shopstar:1626683",
+  "Shopstar:1626751",
   "Shopstar:1626647",
   "Shopstar:16856486",
   "Shopstar:16690569",
@@ -916,10 +916,10 @@
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-digital-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-standard-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Hiraoka:https://hiraoka.com.pe/consola-ps5-pro-digital-2tb",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/152492926/consola-ps5-slim-digital-con-gran-turismo-7-y-astrobot-1tb-playstation-5-hdr",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21289446/consola-ps5-edicion-digital-bundled-con-astro-bot-goty-2024-gran-turismo-7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/128734055/Consola-Playstation-5-Slim-con-Lectora-de-Discos",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153041063/consola-ps5-pro-2tb-edicion-digital",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/152492926/consola-ps5-slim-digital-con-gran-turismo-7-y-astrobot-1tb-playstation-5-hdr",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/139012209/PS5-Consola-Digital-Pro-2TB",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21305933/ps5-standard-astro-bot-gran-turismo-7-pack",
@@ -949,6 +949,7 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156656503/consola-playstation-5-slim-estandar-gt7-astro-bot-blanco",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157971651/playstation-5-slim-con-lectora-astro-bot-gran-turismo7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156906170/consola-playstation-5-sony-slim-con-lectora-de-discos",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/128750699/Consola-Playstation-5-Slim-Lectora-de-Discos-+-Resident-Evil-4-Remake",
   "Tottus:https://tottus.falabella.com.pe/tottus-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam?exp=tottus"
  ],
  "_heartbeat": "2026-11-27 01",
@@ -1810,6 +1811,16 @@
    [
     "2026-11-27T01:10",
     3499.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Falabella:https://www.falabella.com.pe/falabella-pe/product/128750699/Consola-Playstation-5-Slim-Lectora-de-Discos-+-Resident-Evil-4-Remake": {
+  "title": "Consola Playstation 5 Slim Lectora de Discos + Resident Evil 4 Remake",
+  "prices": [
+   [
+    "2026-11-27T06:40",
+    3169.0
    ]
   ],
   "last_alert": null
