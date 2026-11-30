@@ -920,6 +920,7 @@
   "Oechsle:1001406823",
   "Oechsle:1002027767",
   "Oechsle:1002025318",
+  "Oechsle:1001485327",
   "Oechsle:1001437927",
   "Oechsle:1001437928",
   "Oechsle:1001338259",
@@ -930,6 +931,7 @@
   "Plaza Vea:101747826",
   "Plaza Vea:101798975",
   "Plaza Vea:101747853",
+  "Plaza Vea:101802725",
   "Plaza Vea:101784987",
   "Plaza Vea:101713495",
   "Coolbox:100442479",
@@ -940,6 +942,7 @@
   "Promart:1001295145",
   "Promart:1001277674",
   "Promart:1001266520",
+  "Promart:1001298500",
   "Promart:1001288353",
   "Promart:1001635820",
   "Promart:1001636325",
@@ -2035,6 +2038,36 @@
    [
     "2026-11-30T16:30",
     3699.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Oechsle:1001485327": {
+  "title": "Consola Playstation 5 Slim Edición Digital Blanco 825GB + Astro Bot + Gran Turismo 7",
+  "prices": [
+   [
+    "2026-11-30T16:40",
+    3349.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Plaza Vea:101802725": {
+  "title": "Consola Playstation 5 Slim Edición Digital Blanco 825GB + Astro Bot + Gran Turismo 7",
+  "prices": [
+   [
+    "2026-11-30T16:40",
+    3349.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Promart:1001298500": {
+  "title": "Consola Playstation 5 Slim Edición Digital Blanco 825GB + Astro Bot + Gran Turismo 7",
+  "prices": [
+   [
+    "2026-11-30T16:40",
+    3349.0
    ]
   ],
   "last_alert": null
