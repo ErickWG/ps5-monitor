@@ -47,6 +47,10 @@
    [
     "2026-11-30T05:30",
     2749.0
+   ],
+   [
+    "2026-11-30T16:10",
+    3199.0
    ]
   ],
   "last_alert": 2749.0
@@ -902,43 +906,27 @@
   "Oechsle:1002025318",
   "Oechsle:1001437927",
   "Oechsle:1001437928",
-  "Oechsle:1001861652",
   "Oechsle:1001338259",
   "Oechsle:1001460246",
-  "Oechsle:1002072263",
-  "Oechsle:1001861651",
   "Oechsle:1001406839",
-  "Oechsle:1000783003",
   "Plaza Vea:101742681",
-  "Plaza Vea:100965372",
   "Plaza Vea:101742680",
   "Plaza Vea:101747826",
   "Plaza Vea:101798975",
-  "Plaza Vea:102189079",
   "Plaza Vea:101747853",
-  "Plaza Vea:102156079",
-  "Plaza Vea:102156109",
   "Plaza Vea:101784987",
   "Plaza Vea:101713495",
-  "Plaza Vea:102156068",
-  "Plaza Vea:102463139",
   "Coolbox:100442479",
   "Coolbox:100427565",
-  "Promart:1000524588",
-  "Promart:1001514363",
   "Promart:1001366526",
   "Promart:1001295144",
   "Promart:1001366525",
   "Promart:1001295145",
   "Promart:1001277674",
-  "Promart:1001514357",
   "Promart:1001266520",
   "Promart:1001288353",
-  "Promart:1001514410",
-  "Promart:1001514361",
   "Promart:1001635820",
   "Promart:1001636325",
-  "Promart:1001514358",
   "Wong:1095331",
   "Metro:1087880",
   "Shopstar:1458662",
@@ -959,8 +947,8 @@
   "Shopstar:1626641",
   "Shopstar:1626624",
   "Shopstar:1650273",
-  "Shopstar:1650438",
   "Shopstar:1626683",
+  "Shopstar:1650438",
   "Shopstar:1626751",
   "Shopstar:1626647",
   "Shopstar:16856486",
@@ -970,6 +958,7 @@
   "Shopstar:16690575",
   "Shopstar:16664268",
   "Shopstar:1626627",
+  "Shopstar:16664307",
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-digital-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Hiraoka:https://hiraoka.com.pe/consola-ps5-pro-digital-2tb",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21289446/consola-ps5-edicion-digital-bundled-con-astro-bot-goty-2024-gran-turismo-7",
@@ -1093,6 +1082,10 @@
    [
     "2026-11-30T06:10",
     4449.0
+   ],
+   [
+    "2026-11-30T16:10",
+    4549.0
    ]
   ],
   "last_alert": 4449.0
