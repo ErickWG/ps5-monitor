@@ -923,6 +923,7 @@
   "Oechsle:1001485327",
   "Oechsle:1001437927",
   "Oechsle:1001437928",
+  "Oechsle:1001160035",
   "Oechsle:1001338259",
   "Oechsle:1001460246",
   "Oechsle:1001406839",
@@ -930,9 +931,10 @@
   "Plaza Vea:101742680",
   "Plaza Vea:101747826",
   "Plaza Vea:101798975",
+  "Plaza Vea:101501024",
   "Plaza Vea:101747853",
-  "Plaza Vea:101784987",
   "Plaza Vea:101802725",
+  "Plaza Vea:101784987",
   "Plaza Vea:101713495",
   "Coolbox:100442479",
   "Coolbox:100427565",
@@ -2073,6 +2075,26 @@
    [
     "2026-11-30T16:40",
     3349.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Oechsle:1001160035": {
+  "title": "Consola SONY PlayStation PS5 God of War Ragnarok Bundle Color Blanco",
+  "prices": [
+   [
+    "2026-11-30T18:40",
+    2945.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Plaza Vea:101501024": {
+  "title": "Consola SONY PlayStation PS5 God of War Ragnarok Bundle Color Blanco",
+  "prices": [
+   [
+    "2026-11-30T18:40",
+    2945.0
    ]
   ],
   "last_alert": null
