@@ -39,6 +39,10 @@
    [
     "2026-11-26T16:10",
     2749.0
+   ],
+   [
+    "2026-11-30T04:10",
+    3199.0
    ]
   ],
   "last_alert": 2749.0
@@ -591,6 +595,10 @@
    [
     "2026-11-26T16:10",
     2749.0
+   ],
+   [
+    "2026-11-30T04:10",
+    3199.0
    ]
   ],
   "last_alert": 2749.0
@@ -894,8 +902,8 @@
   "Coolbox:100427565",
   "Promart:1000524588",
   "Promart:1001514363",
-  "Promart:1001295144",
   "Promart:1001366526",
+  "Promart:1001295144",
   "Promart:1001366525",
   "Promart:1001295145",
   "Promart:1001277674",
@@ -925,10 +933,10 @@
   "Shopstar:1626712",
   "Shopstar:1626675",
   "Shopstar:1626641",
-  "Shopstar:1650273",
   "Shopstar:1626624",
-  "Shopstar:1650438",
+  "Shopstar:1650273",
   "Shopstar:1626683",
+  "Shopstar:1650438",
   "Shopstar:1626751",
   "Shopstar:1626647",
   "Shopstar:16856486",
@@ -946,8 +954,9 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/128734683/Consola-Playstation-5-Slim-Lectora-de-Discos-+-Grand-Theft-Auto-V",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/139012209/PS5-Consola-Digital-Pro-2TB",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/155735999/ps5-consola-digital-slim-astro-bot-gt-7-bundle-825gb",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/139120294/Consola-PlayStation-5-Pro-2TB",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/141417278/Consola-Sony-Playstation-PS5-Pro-blanco",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651749/sony-playstation-5-pro-cfi-7020-2tb-digital-color-blanco-2024",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/139120294/Consola-PlayStation-5-Pro-2TB",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/133758193/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank",
@@ -956,6 +965,7 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/128752800/Consola-Ps5-Slim-Lectora-de-Discos-+-Elden-Ring-+-God-of-War-Ragnarok",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/128769090/Consola-Ps5-Slim-Lectora-de-Discos+-The-Last-of-Us-1-+The-Last-of-Us-2",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157242115/sony-playstation-5-slim-edicion-digital",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/155307510/consola-playstation-5-slim-edicion-standard-bundle-gran-turismo-7-astro-bot-1tb-lector-de-discos-4",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/152472551/consola-playstation-5-slim-asteo-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/137536220/Sony-PS5-PlayStation-5-Slim-CD-ROOM",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/128751102/Consola-Playstation-5-Slim-Lectora-de-Discos-+-The-Last-of-Us",
@@ -1354,6 +1364,10 @@
    [
     "2026-11-26T17:33",
     2749.0
+   ],
+   [
+    "2026-11-30T04:10",
+    3199.0
    ]
   ],
   "last_alert": 2749.0
@@ -1554,6 +1568,10 @@
    [
     "2026-11-26T17:33",
     4590.0
+   ],
+   [
+    "2026-11-30T04:10",
+    7590.0
    ]
   ],
   "last_alert": null
