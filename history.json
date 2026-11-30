@@ -914,16 +914,16 @@
   "Plaza Vea:101747853",
   "Plaza Vea:102156079",
   "Plaza Vea:102156109",
-  "Plaza Vea:101784987",
   "Plaza Vea:102156068",
+  "Plaza Vea:101784987",
   "Plaza Vea:101713495",
   "Plaza Vea:102463139",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1000524588",
   "Promart:1001514363",
-  "Promart:1001366526",
   "Promart:1001295144",
+  "Promart:1001366526",
   "Promart:1001366525",
   "Promart:1001295145",
   "Promart:1001277674",
@@ -1093,9 +1093,13 @@
    [
     "2026-11-30T04:20",
     4549.0
+   ],
+   [
+    "2026-11-30T06:10",
+    4449.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 4449.0
  },
  "Oechsle:1000783003": {
   "title": "Play Station 5 Slim Lectora de Discos",
@@ -1121,9 +1125,13 @@
    [
     "2026-11-30T04:20",
     4549.0
+   ],
+   [
+    "2026-11-30T06:10",
+    4449.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 4449.0
  },
  "Shopstar:1458662": {
   "title": "Consola PS5 Lector de Discos + Elden Ring + God Of War Ragnarok",
