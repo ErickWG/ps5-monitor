@@ -619,6 +619,10 @@
    [
     "2026-11-30T05:30",
     2749.0
+   ],
+   [
+    "2026-11-30T16:00",
+    3199.0
    ]
   ],
   "last_alert": 2749.0
@@ -989,9 +993,10 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156656503/consola-playstation-5-slim-estandar-gt7-astro-bot-blanco",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157971651/playstation-5-slim-con-lectora-astro-bot-gran-turismo7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/143418064/Consola-PlayStation-PS5-Edicion-Digital-Pack-ASTRO-BOT-Slim",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25",
   "Tottus:https://tottus.falabella.com.pe/tottus-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam?exp=tottus"
  ],
- "_heartbeat": "2026-11-30 10",
+ "_heartbeat": "2026-11-30 11",
  "Plaza Vea:101784987": {
   "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
   "prices": [
@@ -1944,6 +1949,16 @@
    [
     "2026-11-30T15:50",
     3599.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Falabella:https://www.falabella.com.pe/falabella-pe/product/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25": {
+  "title": "Consola Playstation 5 Slim Con Lector De Discos + Ea Sports Fc 25",
+  "prices": [
+   [
+    "2026-11-30T16:00",
+    3869.0
    ]
   ],
   "last_alert": null
