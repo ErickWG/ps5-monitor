@@ -329,6 +329,10 @@
    [
     "2026-11-23T17:20",
     5099.0
+   ],
+   [
+    "2026-11-30T16:30",
+    5499.0
    ]
   ],
   "last_alert": null
@@ -635,6 +639,10 @@
    [
     "2026-11-30T16:00",
     3199.0
+   ],
+   [
+    "2026-11-30T16:30",
+    2749.0
    ]
   ],
   "last_alert": 2749.0
@@ -969,7 +977,10 @@
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-digital-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Hiraoka:https://hiraoka.com.pe/consola-ps5-pro-digital-2tb",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21289446/consola-ps5-edicion-digital-bundled-con-astro-bot-goty-2024-gran-turismo-7",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153041063/consola-ps5-pro-2tb-edicion-digital",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/148779880/Consola-PS5-slim-con-lector-de-discos-1TB-Play-Station-5",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/139012209/PS5-Consola-Digital-Pro-2TB",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/155735999/ps5-consola-digital-slim-astro-bot-gt-7-bundle-825gb",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/141417278/Consola-Sony-Playstation-PS5-Pro-blanco",
@@ -1014,6 +1025,10 @@
    [
     "2026-11-23T17:20",
     3199.0
+   ],
+   [
+    "2026-11-30T16:30",
+    3399.0
    ]
   ],
   "last_alert": null
@@ -1024,6 +1039,10 @@
    [
     "2026-11-23T17:30",
     3199.0
+   ],
+   [
+    "2026-11-30T16:30",
+    3399.0
    ]
   ],
   "last_alert": null
@@ -1432,6 +1451,10 @@
    [
     "2026-11-30T16:20",
     3199.0
+   ],
+   [
+    "2026-11-30T16:30",
+    2749.0
    ]
   ],
   "last_alert": 2749.0
@@ -1532,6 +1555,10 @@
    [
     "2026-11-26T17:33",
     4999.0
+   ],
+   [
+    "2026-11-30T16:30",
+    5399.0
    ]
   ],
   "last_alert": null
@@ -1572,6 +1599,10 @@
    [
     "2026-11-26T17:33",
     2929.0
+   ],
+   [
+    "2026-11-30T16:30",
+    3199.0
    ]
   ],
   "last_alert": null
@@ -1984,6 +2015,26 @@
    [
     "2026-11-30T16:00",
     3869.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Falabella:https://www.falabella.com.pe/falabella-pe/product/148779880/Consola-PS5-slim-con-lector-de-discos-1TB-Play-Station-5": {
+  "title": "Consola PS5 slim con lector de discos 1TB Play Station 5",
+  "prices": [
+   [
+    "2026-11-30T16:30",
+    3449.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7": {
+  "title": "Consola PlayStation 5 slim con lectora + Astro Bot y Gt7",
+  "prices": [
+   [
+    "2026-11-30T16:30",
+    3699.0
    ]
   ],
   "last_alert": null
