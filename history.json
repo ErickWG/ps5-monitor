@@ -157,6 +157,10 @@
    [
     "2026-11-30T05:10",
     3399.0
+   ],
+   [
+    "2026-12-01T06:40",
+    3398.0
    ]
   ],
   "last_alert": null
@@ -275,6 +279,10 @@
    [
     "2026-11-30T05:20",
     3399.0
+   ],
+   [
+    "2026-12-01T06:40",
+    3398.0
    ]
   ],
   "last_alert": null
@@ -605,6 +613,10 @@
    [
     "2026-11-30T05:10",
     3399.0
+   ],
+   [
+    "2026-12-01T06:40",
+    3398.0
    ]
   ],
   "last_alert": null
@@ -954,8 +966,8 @@
   "Plaza Vea:101747826",
   "Plaza Vea:101798975",
   "Plaza Vea:101747853",
-  "Plaza Vea:101802725",
   "Plaza Vea:101784987",
+  "Plaza Vea:101802725",
   "Plaza Vea:101713495",
   "Coolbox:100442479",
   "Coolbox:100427565",
@@ -977,13 +989,14 @@
   "Shopstar:16856452",
   "Shopstar:16690575",
   "Shopstar:16664268",
+  "Shopstar:16664307",
   "Tailoy:https://www.tailoy.com.pe/consola-ps5-hw-pro-7020-digital-91238.html",
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-digital-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21289446/consola-ps5-edicion-digital-bundled-con-astro-bot-goty-2024-gran-turismo-7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153041063/consola-ps5-pro-2tb-edicion-digital",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/159113832/consolas-ps5-slim-con-lectora-de-discos-bundle-astro-bot-y-gt7-latam",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156656503/consola-playstation-5-slim-estandar-gt7-astro-bot-blanco",
@@ -1416,6 +1429,10 @@
    [
     "2026-11-30T05:30",
     3399.0
+   ],
+   [
+    "2026-12-01T06:40",
+    3398.0
    ]
   ],
   "last_alert": null
