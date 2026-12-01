@@ -977,6 +977,7 @@
   "Plaza Vea:101784987",
   "Plaza Vea:101802725",
   "Plaza Vea:101713495",
+  "Plaza Vea:102489368",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1001366526",
@@ -1021,7 +1022,7 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation",
   "Tottus:https://tottus.falabella.com.pe/tottus-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam?exp=tottus"
  ],
- "_heartbeat": "2026-12-01 17",
+ "_heartbeat": "2026-12-01 18",
  "Plaza Vea:101784987": {
   "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
   "prices": [
@@ -2193,5 +2194,15 @@
    ]
   ],
   "last_alert": null
+ },
+ "Plaza Vea:102489368": {
+  "title": "Consola PS5 Digital Slim 825GB",
+  "prices": [
+   [
+    "2026-12-01T23:00",
+    2749.0
+   ]
+  ],
+  "last_alert": 2749.0
  }
 }
