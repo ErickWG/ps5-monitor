@@ -735,6 +735,10 @@
    [
     "2026-11-23T13:30",
     3239.0
+   ],
+   [
+    "2026-12-01T05:10",
+    3399.0
    ]
   ],
   "last_alert": 3239.0
@@ -753,6 +757,10 @@
    [
     "2026-11-23T13:30",
     3629.0
+   ],
+   [
+    "2026-12-01T05:10",
+    3799.0
    ]
   ],
   "last_alert": 3629.0
@@ -835,6 +843,10 @@
    [
     "2026-12-01T04:40",
     2999.0
+   ],
+   [
+    "2026-12-01T05:10",
+    2899.0
    ]
   ],
   "last_alert": 2899.0
@@ -942,8 +954,8 @@
   "Plaza Vea:101747826",
   "Plaza Vea:101798975",
   "Plaza Vea:101747853",
-  "Plaza Vea:101802725",
   "Plaza Vea:101784987",
+  "Plaza Vea:101802725",
   "Plaza Vea:101713495",
   "Coolbox:100442479",
   "Coolbox:100427565",
@@ -965,24 +977,13 @@
   "Shopstar:16856452",
   "Shopstar:16690575",
   "Shopstar:16664268",
-  "Shopstar:1632281",
-  "Shopstar:1626685",
-  "Shopstar:1650494",
-  "Shopstar:1650656",
-  "Shopstar:1626734",
-  "Shopstar:1626639",
-  "Shopstar:1626651",
-  "Shopstar:1650273",
-  "Shopstar:1626683",
-  "Shopstar:1650438",
-  "Shopstar:16664307",
   "Tailoy:https://www.tailoy.com.pe/consola-ps5-hw-pro-7020-digital-91238.html",
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-digital-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21289446/consola-ps5-edicion-digital-bundled-con-astro-bot-goty-2024-gran-turismo-7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153041063/consola-ps5-pro-2tb-edicion-digital",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/159113832/consolas-ps5-slim-con-lectora-de-discos-bundle-astro-bot-y-gt7-latam",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156656503/consola-playstation-5-slim-estandar-gt7-astro-bot-blanco",
@@ -992,6 +993,7 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157971651/playstation-5-slim-con-lectora-astro-bot-gran-turismo7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651749/sony-playstation-5-pro-cfi-7020-2tb-digital-color-blanco-2024",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21305933/ps5-standard-astro-bot-gran-turismo-7-pack",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/155735999/ps5-consola-digital-slim-astro-bot-gt-7-bundle-825gb",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation",
@@ -2126,6 +2128,16 @@
    [
     "2026-11-30T19:20",
     4399.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Falabella:https://www.falabella.com.pe/falabella-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam": {
+  "title": "PlayStation 5 Hw 2115 Digital Gt7 Astro Latam",
+  "prices": [
+   [
+    "2026-12-01T05:10",
+    2999.0
    ]
   ],
   "last_alert": null
