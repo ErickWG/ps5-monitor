@@ -967,12 +967,12 @@
   "Oechsle:2750790",
   "Oechsle:1001406823",
   "Oechsle:1002027767",
-  "Oechsle:1002025318",
   "Oechsle:1001485327",
   "Oechsle:1001437927",
   "Oechsle:1001437928",
   "Oechsle:1001338259",
   "Oechsle:1001460246",
+  "Oechsle:1002025318",
   "Oechsle:1001406839",
   "Plaza Vea:101742681",
   "Plaza Vea:101742680",
@@ -983,6 +983,7 @@
   "Plaza Vea:101784987",
   "Plaza Vea:101802725",
   "Plaza Vea:101713495",
+  "Plaza Vea:102405260",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1001295144",
@@ -1078,9 +1079,13 @@
    [
     "2026-11-30T16:30",
     3399.0
+   ],
+   [
+    "2026-12-02T22:30",
+    3279.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 3279.0
  },
  "Oechsle:1001406823": {
   "title": "Consola Sony PlayStation 5 Slim Blanco 4K 825 GB Digital",
@@ -2292,6 +2297,10 @@
    [
     "2026-12-02T16:56",
     3699.0
+   ],
+   [
+    "2026-12-02T22:30",
+    3999.0
    ]
   ],
   "last_alert": null
