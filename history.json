@@ -966,13 +966,13 @@
   "Oechsle:3011841",
   "Oechsle:2750790",
   "Oechsle:1001406823",
-  "Oechsle:1002027767",
+  "Oechsle:1002025318",
   "Oechsle:1001485327",
   "Oechsle:1001437927",
   "Oechsle:1001437928",
   "Oechsle:1001338259",
   "Oechsle:1001460246",
-  "Oechsle:1002025318",
+  "Oechsle:1002027767",
   "Oechsle:1001406839",
   "Plaza Vea:101742681",
   "Plaza Vea:101742680",
@@ -1043,12 +1043,12 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/156651749/sony-playstation-5-pro-cfi-7020-2tb-digital-color-blanco-2024?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/139120294/Consola-PlayStation-5-Pro-2TB?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25?exp=so_com",
-  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472959/consola-ps5-edicion-ghost-of-yotei-gold-edition?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/132915923/Consola-PS5-Digital-Slim-+-Returnal-+Ratchet-Clank.?exp=so_com",
-  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159010431/consola-estandar-playstation-5-console-1tb-sony-white?exp=so_com",
@@ -1749,6 +1749,10 @@
    [
     "2026-12-02T20:40",
     2699.0
+   ],
+   [
+    "2026-12-02T21:50",
+    2999.0
    ]
   ],
   "last_alert": 2699.0
@@ -2307,6 +2311,10 @@
    [
     "2026-12-02T20:40",
     2699.0
+   ],
+   [
+    "2026-12-02T21:50",
+    2999.0
    ]
   ],
   "last_alert": 2699.0
