@@ -173,12 +173,29 @@ def fetch_tailoy():
     return fetch_magento("Tailoy", TAILOY)
 
 
-# ---------------------------------------------------------------- Falabella y Tottus (misma plataforma)
-FALA = {
-    "Falabella": "https://www.falabella.com.pe/falabella-pe/search?Ntt=",
-    "Tottus": "https://tottus.falabella.com.pe/tottus-pe/search?Ntt=",
-}
+# ---------------------------------------------------------------- Falabella, Tottus y Sodimac (misma plataforma)
 FALA_QUERIES = ["consola ps5", "ps5 pro", "playstation 5", "ps5 slim"]
+
+
+def _paged(url, pages=(1, 2, 3)):
+    """Cada pagina trae ~48 productos; las consolas pueden estar en la 2 o 3."""
+    sep = "&" if "?" in url else "?"
+    return [url if p == 1 else f"{url}{sep}page={p}" for p in pages]
+
+
+def _search_urls(prefix, queries=FALA_QUERIES, pages=(1,)):
+    return [u for q in queries for u in _paged(prefix + urllib.parse.quote_plus(q), pages)]
+
+
+FALA = {  # tienda -> paginas a leer (busquedas y colecciones)
+    "Falabella": _search_urls("https://www.falabella.com.pe/falabella-pe/search?Ntt=", pages=(1, 2)) + [
+        u for base in ("https://www.falabella.com.pe/falabella-pe/collection/ps5",
+                       "https://www.falabella.com.pe/falabella-pe/collection/ps5-pro",
+                       "https://www.falabella.com.pe/falabella-pe/shop/ps5") for u in _paged(base)],
+    "Tottus": _search_urls("https://tottus.falabella.com.pe/tottus-pe/search?Ntt="),
+    # Sodimac no trae resultados en su busqueda; si en sus paginas de marca
+    "Sodimac": _paged("https://www.sodimac.com.pe/sodimac-pe/b/ps5") + ["https://www.sodimac.com.pe/sodimac-pe/b/playstation"],
+}
 
 
 def next_data(html):
@@ -207,14 +224,14 @@ def money(s):
     return float(re.sub(r"[^\d.]", "", str(s).replace(",", "")) or 0)
 
 
-def fetch_falabella(name, search_url):
+def fetch_falabella(name, pages):
     """Precio = el publico (evento/internet), NO el tachado ni el exclusivo de tarjeta CMR; este va aparte."""
     found = {}
-    for q in FALA_QUERIES:
+    for page_url in pages:
         try:
-            res = find_results(next_data(http_text(search_url + urllib.parse.quote_plus(q), timeout=40)) or {}) or []
+            res = find_results(next_data(http_text(page_url, timeout=40)) or {}) or []
         except Exception as e:
-            print(f"[!] {name} ({q}): {e}")
+            print(f"[!] {name} ({page_url.rsplit('/', 1)[-1][:30]}): {e}")
             continue
         for p in res:
             title = p.get("displayName", "")
@@ -245,6 +262,46 @@ def fetch_falabella(name, search_url):
             extra += f"{' | ' if extra else ''}Con tarjeta CMR: S/ {f['cmr']:,.0f}"
         out.append({"key": f"{name}:{url}", "store": name, "title": f["title"], "price": f["price"],
                     "url": url, "extra": extra})
+    return out
+
+
+# ---------------------------------------------------------------- Juntoz (marketplace)
+JUNTOZ_QUERIES = ["consola ps5", "ps5 pro", "playstation 5", "ps5 slim"]
+
+
+def fetch_juntoz():
+    """Los productos vienen como JSON dentro de la pagina. Precio = precio especial (actual), no el tachado."""
+    found = {}
+    dec = json.JSONDecoder()
+    for q in JUNTOZ_QUERIES:
+        try:
+            html = http_text("https://juntoz.com/catalogo?keywords=" + urllib.parse.quote_plus(q), timeout=40)
+        except Exception as e:
+            print(f"[!] Juntoz ({q}): {e}")
+            continue
+        html = html.replace('\\"', '"')
+        for m in re.finditer(r'\{"seoUrl":', html):
+            try:
+                o, _ = dec.raw_decode(html[m.start():])
+            except ValueError:
+                continue
+            title = o.get("name", "")
+            price = float((o.get("specialPrice") if o.get("hasSpecialPrice") else None) or o.get("price") or 0)
+            if not is_console_title(title) or price < MIN_PRICE:
+                continue
+            found[o["seoUrl"]] = {"title": title, "price": price, "seller": o.get("storeName", "")}
+    out = []
+    for seo, f in found.items():  # validar stock en la ficha ("stock":N)
+        url = "https://juntoz.com/producto/" + seo
+        try:
+            page = http_text(url, timeout=40).replace('\\"', '"')
+        except Exception:
+            continue
+        st = re.search(r'"stock":(\d+)', page)
+        if not st or int(st.group(1)) <= 0:
+            continue
+        out.append({"key": f"Juntoz:{seo}", "store": "Juntoz", "title": f["title"], "price": f["price"],
+                    "url": url, "extra": f"Vendedor: {f['seller']}" if f["seller"] else ""})
     return out
 
 
@@ -461,6 +518,7 @@ def collect():
     sources = [(n, (lambda n=n, b=b: fetch_vtex(n, b))) for n, b in VTEX.items()]
     sources += [(n, (lambda n=n, b=b: fetch_magento(n, b))) for n, b in MAGENTO.items()]
     sources += [(n, (lambda n=n, u=u: fetch_falabella(n, u))) for n, u in FALA.items()]
+    sources.append(("Juntoz", fetch_juntoz))
     if ML_PROFILE.exists():  # Mercado Libre solo corre donde hay sesion guardada (tu PC)
         sources.append(("Mercado Libre", fetch_mercadolibre))
     import os
@@ -537,7 +595,8 @@ def main():
     items = collect()
     if "--list" in args:
         for i in sorted(items, key=lambda x: x["price"]):
-            print(f"S/ {i['price']:>8,.0f}  {i['store']:<13} {i['title']}")
+            print(f"S/ {i['price']:>6,.0f}  {i['store']:<13} {i['title'][:70]}"
+                  + (f"  [{i['extra']}]" if i.get("extra") else "") + f"\n          {i['url']}")
         return
 
     state = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {}
