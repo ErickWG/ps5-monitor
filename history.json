@@ -982,6 +982,7 @@
   "Plaza Vea:101802725",
   "Plaza Vea:101784987",
   "Plaza Vea:101713495",
+  "Plaza Vea:102405260",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1001295144",
@@ -1029,7 +1030,7 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25",
   "Tottus:https://tottus.falabella.com.pe/tottus-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam?exp=tottus"
  ],
- "_heartbeat": "2026-12-02 10",
+ "_heartbeat": "2026-12-02 11",
  "Plaza Vea:101784987": {
   "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
   "prices": [
@@ -2215,5 +2216,15 @@
    ]
   ],
   "last_alert": 2749.0
+ },
+ "Plaza Vea:102405260": {
+  "title": "Consola PlayStation 5 Slim Digital Wolverine Edition",
+  "prices": [
+   [
+    "2026-12-02T16:00",
+    3199.0
+   ]
+  ],
+  "last_alert": null
  }
 }
