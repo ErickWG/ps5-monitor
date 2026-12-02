@@ -980,13 +980,14 @@
   "Plaza Vea:102489368",
   "Plaza Vea:101798975",
   "Plaza Vea:101747853",
-  "Plaza Vea:101802725",
   "Plaza Vea:101784987",
+  "Plaza Vea:101802725",
   "Plaza Vea:101713495",
+  "Plaza Vea:102405260",
   "Coolbox:100442479",
   "Coolbox:100427565",
-  "Promart:1001366526",
   "Promart:1001295144",
+  "Promart:1001366526",
   "Promart:1001366525",
   "Promart:1001295145",
   "Promart:1001277674",
@@ -1048,8 +1049,8 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/132915923/Consola-PS5-Digital-Slim-+-Returnal-+Ratchet-Clank.?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7?exp=so_com",
-  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159010431/consola-estandar-playstation-5-console-1tb-sony-white?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159406871/consola-sony-playstation-5-ps5-edicion-standard-latam-825-gb-con-2-juegos?exp=so_com"
  ],
@@ -1744,6 +1745,10 @@
    [
     "2026-12-02T17:30",
     2999.0
+   ],
+   [
+    "2026-12-02T20:40",
+    2699.0
    ]
   ],
   "last_alert": 2699.0
@@ -2298,6 +2303,10 @@
    [
     "2026-12-02T17:41",
     2999.0
+   ],
+   [
+    "2026-12-02T20:40",
+    2699.0
    ]
   ],
   "last_alert": 2699.0
