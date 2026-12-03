@@ -982,7 +982,6 @@
   "Plaza Vea:101784987",
   "Plaza Vea:101802725",
   "Plaza Vea:101713495",
-  "Plaza Vea:102405260",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Promart:1001366526",
@@ -1024,8 +1023,8 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/160797994/consola-sony-ps5-digital-bundle-marvels-wolverine-battle-yellow",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21305933/ps5-standard-astro-bot-gran-turismo-7-pack",
@@ -1042,6 +1041,7 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/156651749/sony-playstation-5-pro-cfi-7020-2tb-digital-color-blanco-2024?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/147831003/PS5-Consola-Standard-Slim-Astro-Bot-+-GT-7-Bundle?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/139120294/Consola-PlayStation-5-Pro-2TB?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/143418064/Consola-PlayStation-PS5-Edicion-Digital-Pack-ASTRO-BOT-Slim?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
@@ -1054,7 +1054,7 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159010431/consola-estandar-playstation-5-console-1tb-sony-white?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159406871/consola-sony-playstation-5-ps5-edicion-standard-latam-825-gb-con-2-juegos?exp=so_com"
  ],
- "_heartbeat": "2026-12-02 20",
+ "_heartbeat": "2026-12-02 21",
  "Plaza Vea:101784987": {
   "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
   "prices": [
@@ -2565,6 +2565,16 @@
    [
     "2026-12-03T01:30",
     3399.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/143418064/Consola-PlayStation-PS5-Edicion-Digital-Pack-ASTRO-BOT-Slim?exp=so_com": {
+  "title": "Consola PlayStation PS5 Edición Digital  Pack ASTRO BOT Slim",
+  "prices": [
+   [
+    "2026-12-03T02:00",
+    3599.0
    ]
   ],
   "last_alert": null
