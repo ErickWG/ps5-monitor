@@ -964,6 +964,7 @@
  "_seen": [
   "Oechsle:3011843",
   "Oechsle:3011841",
+  "Oechsle:2750790",
   "Oechsle:1001406823",
   "Oechsle:1001485327",
   "Oechsle:1001437927",
@@ -986,6 +987,7 @@
   "Promart:1001295144",
   "Promart:1001366525",
   "Promart:1001295145",
+  "Promart:1001277674",
   "Promart:1001266520",
   "Promart:1001298500",
   "Promart:1001288353",
@@ -1045,8 +1047,8 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472959/consola-ps5-edicion-ghost-of-yotei-gold-edition?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/132915923/Consola-PS5-Digital-Slim-+-Returnal-+Ratchet-Clank.?exp=so_com",
-  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159406871/consola-sony-playstation-5-ps5-edicion-standard-latam-825-gb-con-2-juegos?exp=so_com"
@@ -2066,9 +2068,13 @@
    [
     "2026-11-27T03:50",
     2999.0
+   ],
+   [
+    "2026-12-03T17:10",
+    2899.0
    ]
   ],
-  "last_alert": 2799.0
+  "last_alert": 2899.0
  },
  "Plaza Vea:102463139": {
   "title": "Consola PlayStation 5 Slim Lectora de Discos - Grand Theft Auto VI",
