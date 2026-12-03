@@ -1047,8 +1047,8 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472959/consola-ps5-edicion-ghost-of-yotei-gold-edition?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/132915923/Consola-PS5-Digital-Slim-+-Returnal-+Ratchet-Clank.?exp=so_com",
-  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150812123/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150815461/consola-ps5-slim-con-lector-de-discos-spider-man-2?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159406871/consola-sony-playstation-5-ps5-edicion-standard-latam-825-gb-con-2-juegos?exp=so_com"
@@ -1658,6 +1658,10 @@
    [
     "2026-11-26T17:33",
     3399.0
+   ],
+   [
+    "2026-12-03T20:30",
+    3599.0
    ]
   ],
   "last_alert": null
@@ -2342,6 +2346,10 @@
    [
     "2026-12-02T21:50",
     2999.0
+   ],
+   [
+    "2026-12-03T20:30",
+    3199.0
    ]
   ],
   "last_alert": 2699.0
@@ -2580,6 +2588,10 @@
    [
     "2026-12-03T01:30",
     3399.0
+   ],
+   [
+    "2026-12-03T20:30",
+    3599.0
    ]
   ],
   "last_alert": null
