@@ -1023,14 +1023,15 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/160797994/consola-sony-ps5-digital-bundle-marvels-wolverine-battle-yellow",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/155735999/ps5-consola-digital-slim-astro-bot-gt-7-bundle-825gb",
   "Tottus:https://tottus.falabella.com.pe/tottus-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam?exp=tottus",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/148779880/Consola-PS5-slim-con-lector-de-discos-1TB-Play-Station-5?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472551/consola-playstation-5-slim-asteo-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153041063/consola-ps5-pro-2tb-edicion-digital?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/156651765/sony-playstation-5-slim-1tb-con-lector-de-discos-color-blanco?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation?exp=so_com",
@@ -1045,12 +1046,13 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472959/consola-ps5-edicion-ghost-of-yotei-gold-edition?exp=so_com",
+  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472612/consola-ps5-edicion-ghost-of-yotei-black-edition?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/132915923/Consola-PS5-Digital-Slim-+-Returnal-+Ratchet-Clank.?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/150871671/consola-ps5-slim-con-lectora-bundle-astrobot-1tb-gran-turismo-7?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159406871/consola-sony-playstation-5-ps5-edicion-standard-latam-825-gb-con-2-juegos?exp=so_com"
  ],
- "_heartbeat": "2026-12-04 06",
+ "_heartbeat": "2026-12-04 07",
  "Plaza Vea:101784987": {
   "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
   "prices": [
@@ -2613,6 +2615,26 @@
    [
     "2026-12-03T10:10",
     3579.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472551/consola-playstation-5-slim-asteo-bot-y-gt7?exp=so_com": {
+  "title": "Consola PlayStation 5 slim + Asteo Bot y Gt7.",
+  "prices": [
+   [
+    "2026-12-04T12:01",
+    3899.0
+   ]
+  ],
+  "last_alert": null
+ },
+ "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/152472612/consola-ps5-edicion-ghost-of-yotei-black-edition?exp=so_com": {
+  "title": "Consola Ps5 Edicion  Ghost of yotei Black Edition",
+  "prices": [
+   [
+    "2026-12-04T12:01",
+    4399.0
    ]
   ],
   "last_alert": null
