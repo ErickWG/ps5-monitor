@@ -1655,6 +1655,10 @@
    [
     "2026-12-02T19:50",
     5599.0
+   ],
+   [
+    "2026-12-04T16:30",
+    5799.0
    ]
   ],
   "last_alert": null
@@ -2185,9 +2189,13 @@
    [
     "2026-12-02T19:30",
     3649.0
+   ],
+   [
+    "2026-12-04T16:30",
+    3529.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 3529.0
  },
  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7": {
   "title": "Consola PlayStation 5 slim con lectora + Astro Bot y Gt7",
@@ -2375,6 +2383,10 @@
    [
     "2026-12-02T19:30",
     5599.0
+   ],
+   [
+    "2026-12-04T16:30",
+    5799.0
    ]
   ],
   "last_alert": null
@@ -2569,9 +2581,13 @@
    [
     "2026-12-02T19:30",
     3649.0
+   ],
+   [
+    "2026-12-04T16:30",
+    3529.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 3529.0
  },
  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7?exp=so_com": {
   "title": "Consola PlayStation 5 slim con lectora + Astro Bot y Gt7",
