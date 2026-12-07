@@ -2418,9 +2418,13 @@
    [
     "2026-12-06T05:00",
     4299.0
+   ],
+   [
+    "2026-12-07T23:10",
+    3999.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 3999.0
  },
  "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/155735999/ps5-consola-digital-slim-astro-bot-gt-7-bundle-825gb?exp=so_com": {
   "title": "PS5 Consola Digital Slim Astro Bot + GT 7 Bundle 825GB",
