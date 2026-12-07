@@ -1121,6 +1121,10 @@
    [
     "2026-12-07T05:10",
     3399.0
+   ],
+   [
+    "2026-12-07T14:50",
+    3299.0
    ]
   ],
   "last_alert": 3299.0
@@ -2243,9 +2247,13 @@
    [
     "2026-12-07T05:10",
     3349.0
+   ],
+   [
+    "2026-12-07T14:50",
+    3189.0
    ]
   ],
-  "last_alert": null
+  "last_alert": 3189.0
  },
  "Plaza Vea:101802725": {
   "title": "Consola Playstation 5 Slim Edición Digital Blanco 825GB + Astro Bot + Gran Turismo 7",
