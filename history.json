@@ -1025,6 +1025,7 @@
   "Promart:1001266520",
   "Promart:1001298500",
   "Promart:1001288353",
+  "Promart:1001702459",
   "Promart:1001635820",
   "Promart:1001636325",
   "Wong:1095331",
@@ -1060,8 +1061,8 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156680136/playstation-5-hw-2115-digital-gt7-astro-latam",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/160797994/consola-sony-ps5-digital-bundle-marvels-wolverine-battle-yellow",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/155735999/ps5-consola-digital-slim-astro-bot-gt-7-bundle-825gb",
@@ -2740,6 +2741,10 @@
    [
     "2026-12-04T23:40",
     5449.0
+   ],
+   [
+    "2026-12-07T22:28",
+    6309.0
    ]
   ],
   "last_alert": null
@@ -2943,5 +2948,15 @@
    ]
   ],
   "last_alert": 2715.0
+ },
+ "Promart:1001702459": {
+  "title": "Consola PlayStation 5 Slim 1 TB",
+  "prices": [
+   [
+    "2026-12-07T22:28",
+    3399.0
+   ]
+  ],
+  "last_alert": null
  }
 }
