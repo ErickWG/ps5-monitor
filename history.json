@@ -999,8 +999,8 @@
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Coolbox:100440261",
-  "Promart:1001295144",
   "Promart:1001366526",
+  "Promart:1001295144",
   "Promart:1001366525",
   "Promart:1001295145",
   "Promart:1001266520",
@@ -1014,6 +1014,7 @@
   "Shopstar:16690575",
   "Shopstar:16664268",
   "Tailoy:https://www.tailoy.com.pe/ps5-consola-digital-bundle-astro-bot-gran-turismo-7-825gb-105207.html",
+  "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-digital-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Hiraoka:https://hiraoka.com.pe/consola-playstation-5-standard-edition-1tb-gran-turismo-7-astro-bot-bundle",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21289446/consola-ps5-edicion-digital-bundled-con-astro-bot-goty-2024-gran-turismo-7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/148779880/Consola-PS5-slim-con-lector-de-discos-1TB-Play-Station-5",
@@ -1116,6 +1117,10 @@
    [
     "2026-12-01T15:00",
     3299.0
+   ],
+   [
+    "2026-12-07T05:10",
+    3399.0
    ]
   ],
   "last_alert": 3299.0
@@ -2234,6 +2239,10 @@
    [
     "2026-12-01T15:00",
     3189.0
+   ],
+   [
+    "2026-12-07T05:10",
+    3349.0
    ]
   ],
   "last_alert": null
@@ -2248,6 +2257,10 @@
    [
     "2026-12-02T22:40",
     3229.0
+   ],
+   [
+    "2026-12-07T05:10",
+    3349.0
    ]
   ],
   "last_alert": 3229.0
