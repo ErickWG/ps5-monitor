@@ -1005,13 +1005,13 @@
   "Plaza Vea:100965373",
   "Plaza Vea:100965362",
   "Plaza Vea:100965342",
+  "Plaza Vea:101747853",
   "Plaza Vea:100965384",
   "Plaza Vea:100965354",
   "Plaza Vea:100965341",
-  "Plaza Vea:101747853",
-  "Plaza Vea:100965343",
   "Plaza Vea:100965386",
   "Plaza Vea:100965358",
+  "Plaza Vea:100965343",
   "Plaza Vea:102408152",
   "Plaza Vea:100965382",
   "Plaza Vea:100965371",
@@ -1020,10 +1020,10 @@
   "Plaza Vea:100965377",
   "Plaza Vea:100965375",
   "Plaza Vea:100965393",
-  "Plaza Vea:101802725",
-  "Plaza Vea:100965392",
   "Plaza Vea:101784987",
+  "Plaza Vea:101802725",
   "Plaza Vea:101713495",
+  "Plaza Vea:100965392",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Coolbox:100440261",
@@ -1583,6 +1583,10 @@
    [
     "2026-11-30T16:30",
     2749.0
+   ],
+   [
+    "2026-12-08T05:20",
+    3199.0
    ]
   ],
   "last_alert": 2749.0
