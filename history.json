@@ -1018,13 +1018,11 @@
   "Plaza Vea:101747826",
   "Plaza Vea:102489368",
   "Plaza Vea:101798975",
-  "Plaza Vea:100965373",
   "Plaza Vea:100965362",
   "Plaza Vea:100965342",
   "Plaza Vea:101747853",
   "Plaza Vea:100965384",
   "Plaza Vea:100965354",
-  "Plaza Vea:100965341",
   "Plaza Vea:100965386",
   "Plaza Vea:100965358",
   "Plaza Vea:100965343",
@@ -1034,11 +1032,12 @@
   "Plaza Vea:100965391",
   "Plaza Vea:100965377",
   "Plaza Vea:100965375",
-  "Plaza Vea:100965393",
   "Plaza Vea:101784987",
   "Plaza Vea:101802725",
   "Plaza Vea:101713495",
-  "Plaza Vea:100965382",
+  "Plaza Vea:100965392",
+  "Plaza Vea:100965373",
+  "Plaza Vea:100965341",
   "Coolbox:100442479",
   "Coolbox:100427565",
   "Coolbox:100440261",
@@ -1090,6 +1089,7 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/135483800/Consola-SONY-PlayStation-PS5-God-of-War-Ragnarok-Bundle-Color-Blanco",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/160797994/consola-sony-ps5-digital-bundle-marvels-wolverine-battle-yellow",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/155735999/ps5-consola-digital-slim-astro-bot-gt-7-bundle-825gb",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco?exp=so_com",
@@ -1118,7 +1118,7 @@
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/133324531/Consola-PS5-Slim-Digital-1TB-+-Returnal-+-Ratchet-Clank?exp=so_com",
   "Sodimac:https://www.sodimac.com.pe/sodimac-pe/articulo/159406871/consola-sony-playstation-5-ps5-edicion-standard-latam-825-gb-con-2-juegos?exp=so_com"
  ],
- "_heartbeat": "2026-12-11 13",
+ "_heartbeat": "2026-12-11 14",
  "Plaza Vea:101784987": {
   "title": "Consola Playstation 5 Slim con lector de discos - Astrobot - Gran Turismo 7",
   "prices": [
@@ -3132,5 +3132,15 @@
    ]
   ],
   "last_alert": null
+ },
+ "Falabella:https://www.falabella.com.pe/falabella-pe/product/135483800/Consola-SONY-PlayStation-PS5-God-of-War-Ragnarok-Bundle-Color-Blanco": {
+  "title": "Consola PlayStation PS5 God of War Ragnarok Bundle Color Blanco",
+  "prices": [
+   [
+    "2026-12-11T19:10",
+    2883.0
+   ]
+  ],
+  "last_alert": 2883.0
  }
 }
