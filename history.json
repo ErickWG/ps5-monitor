@@ -1011,6 +1011,7 @@
   "Oechsle:1001437928",
   "Oechsle:1001338259",
   "Oechsle:1001460246",
+  "Oechsle:1002072263",
   "Oechsle:1001406839",
   "Plaza Vea:102405260",
   "Plaza Vea:101742681",
@@ -1019,25 +1020,23 @@
   "Plaza Vea:102489368",
   "Plaza Vea:101798975",
   "Plaza Vea:100965373",
-  "Plaza Vea:100965362",
-  "Plaza Vea:100965342",
   "Plaza Vea:101747853",
   "Plaza Vea:100965384",
   "Plaza Vea:100965354",
   "Plaza Vea:100965341",
   "Plaza Vea:100965386",
   "Plaza Vea:100965358",
-  "Plaza Vea:100965343",
   "Plaza Vea:102408152",
   "Plaza Vea:100965382",
   "Plaza Vea:100965371",
   "Plaza Vea:100965365",
-  "Plaza Vea:100965377",
   "Plaza Vea:100965393",
   "Plaza Vea:101784987",
   "Plaza Vea:101802725",
   "Plaza Vea:101713495",
   "Plaza Vea:100965392",
+  "Plaza Vea:102463139",
+  "Plaza Vea:100965343",
   "Plaza Vea:100965391",
   "Coolbox:100442479",
   "Coolbox:100427565",
@@ -1086,8 +1085,8 @@
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/143418064/Consola-PlayStation-PS5-Edicion-Digital-Pack-ASTRO-BOT-Slim",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/150872527/consola-playstation-5-slim-con-lector-de-discos-ea-sports-fc-25",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/157715958/consola-sony-playstation-5-slim-digital-825-gb-color-blanco",
-  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/153613717/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
+  "Falabella:https://www.falabella.com.pe/falabella-pe/product/153624363/consola-playstation-5-slim-con-lectora-astro-bot-y-gt7",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/156651755/consola-de-juegos-ps5-slim-ghost-of-yotei-1tb-playstation",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/160797994/consola-sony-ps5-digital-bundle-marvels-wolverine-battle-yellow",
   "Falabella:https://www.falabella.com.pe/falabella-pe/product/21305933/ps5-standard-astro-bot-gran-turismo-7-pack",
@@ -1259,6 +1258,10 @@
    [
     "2026-11-27T20:00",
     3399.0
+   ],
+   [
+    "2026-12-11T22:20",
+    3969.0
    ]
   ],
   "last_alert": 3199.0
@@ -2229,6 +2232,10 @@
    [
     "2026-11-28T02:20",
     3399.0
+   ],
+   [
+    "2026-12-11T22:20",
+    3969.0
    ]
   ],
   "last_alert": null
