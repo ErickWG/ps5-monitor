@@ -386,6 +386,7 @@
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-de-14000-btu-inverter-frio-solo-1000761039/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter-1002085163/p",
+   "https://www.oechsle.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32--mmt12cdbwcc32ec1-1002136470/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1002150669/p",
    "https://www.oechsle.pe/aire-acondicionado-split-sole-solair021-de-12000-btu-1002145245/p"
   ],
@@ -943,6 +944,7 @@
    "https://www.promart.pe/aire-acondicionado-split-khone-kms-12k-r410a-12000-btu-h-blanco-156217/p",
    "https://www.promart.pe/aire-acondicionado-split-khone-kms-18k-r410a-18000-btu-h-blanco-156225/p",
    "https://www.promart.pe/aire-acondicionado-split-khone-kms-24k-r410a-24000-btu-h-blanco-156222/p",
+   "https://www.promart.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32-mmt12cdbwcc32ec1-1001705453/p",
    "https://www.promart.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1001716826/p",
    "https://www.promart.pe/aire-acondicionado-split-mabe-mmt09cdbwccc1-9000-btu/p",
    "https://www.promart.pe/aire-acondicionado-split-pared-york-r410a-18000-btu-h-blanco-158639/p",
@@ -1044,64 +1046,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-28 13",
+ "heartbeat": "2026-12-28 14",
  "ml_last": 1798483217.9945118,
- "news": [
-  [
-   "Falabella",
-   "Aire Acondicionado WindFree 18K BTU Frio/Calor AR60H18C1DW/PE",
-   3999.9,
-   "https://www.falabella.com.pe/falabella-pe/product/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe"
-  ],
-  [
-   "Falabella",
-   "Aire Acondicionado WindFree 24K BTU Frio/Calor AR60H24C1DW/PE",
-   4699.9,
-   "https://www.falabella.com.pe/falabella-pe/product/158531842/aire-acondicionado-windfree-24k-btu-frio-calor-ar60h24c1dw-pe"
-  ],
-  [
-   "Falabella",
-   "Aire Acondicionado WindFree 12K BTU Frio/Calor AR60H12C1DW/PE",
-   3299.9,
-   "https://www.falabella.com.pe/falabella-pe/product/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe"
-  ],
-  [
-   "Sodimac",
-   "Aire Acondicionado WindFree 12K BTU Frio/Calor AR60H12C1DW/PE",
-   3299.9,
-   "https://www.sodimac.com.pe/sodimac-pe/articulo/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe?exp=so_com"
-  ],
-  [
-   "Sodimac",
-   "Aire Acondicionado WindFree 24K BTU Frio/Calor AR60H24C1DW/PE",
-   4699.9,
-   "https://www.sodimac.com.pe/sodimac-pe/articulo/158531842/aire-acondicionado-windfree-24k-btu-frio-calor-ar60h24c1dw-pe?exp=so_com"
-  ],
-  [
-   "Sodimac",
-   "Aire Acondicionado WindFree 18K BTU Frio/Calor AR60H18C1DW/PE",
-   3999.9,
-   "https://www.sodimac.com.pe/sodimac-pe/articulo/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe?exp=so_com"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado WindFree 18K BTU Frio/Calor AR60H18C1DW/PE",
-   3999.9,
-   "https://www.falabella.com.pe/falabella-pe/product/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado WindFree 24K BTU Frio/Calor AR60H24C1DW/PE",
-   4699.9,
-   "https://www.falabella.com.pe/falabella-pe/product/158531842/aire-acondicionado-windfree-24k-btu-frio-calor-ar60h24c1dw-pe"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado WindFree 12K BTU Frio/Calor AR60H12C1DW/PE",
-   3299.9,
-   "https://www.falabella.com.pe/falabella-pe/product/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
