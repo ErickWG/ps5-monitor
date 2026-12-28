@@ -662,7 +662,13 @@ def status_line(st):
     return f"{st.name:<14} {len(st.seen):>3} aires leídos, {len(st.items):>2} en oferta con stock{note}"
 
 
-MANUAL = {  # bloquean al monitor; no se fuerza el bloqueo, se revisan a mano
+MANUAL = {  # bloquean al monitor (algunas solo desde GitHub); no se fuerza el bloqueo, se revisan a mano
+    "Abancay": "https://abancay.com.pe/?s=aire+acondicionado&post_type=product",
+    "Juntoz": "https://juntoz.com/catalogo?keywords=aire+acondicionado",
+    "LG": "https://www.lg.com/pe/aire-acondicionado-residencial/todo-aire-acondicionado-residencial/",
+    "Samsung": "https://www.samsung.com/pe/air-conditioners/all-air-conditioners/",
+    "DC Energy": "https://dc-energy.com.pe/tienda-aire.html",
+    "Purio": "https://www.purioperu.com",
     "Ripley": "https://simple.ripley.com.pe/electrohogar/climatizacion/aire-acondicionado",
     "Efe": "https://www.efe.com.pe/electrohogar/climatizacion/aires-acondicionados.html",
     "La Curacao": "https://www.lacuracao.pe/electrohogar/climatizacion/aires-acondicionados.html",
@@ -781,13 +787,17 @@ def check(cfg):
     if cfg.get("watching") and state.get("heartbeat") != hour:  # "todo OK" una vez por hora
         ok = sum(1 for st in stores if not st.errors)
         cheapest = min(items, key=lambda x: x["price"], default=None)
-        broken = [st.name for st in stores if not st.seen and state["catalog"].get(st.name) and st.name not in MANUAL]
+        broken = [st.name for st in stores if not st.seen and (state["catalog"].get(st.name) or st.name in MANUAL)]
         text = (f"✅ Monitor de aires OK\n{len(items)} ofertas con stock bajo S/ {cfg['max_price']:,.0f}; "
                 f"{ok} de {len(stores)} tiendas leídas sin errores")
         if cheapest:
             text += f"\nLa más barata: S/ {cheapest['price']:,.0f} ({cheapest['store']})"
+            if cheapest["extra"]:
+                text += f"\n{cheapest['extra']}"
         if broken:
-            text += "\n⚠️ Antes tenían aires y hoy no se leen: " + ", ".join(broken)
+            text += "\n⚠️ No pude leer (revísalas a mano): " + ", ".join(broken)
+            if "Abancay" in broken:
+                text += "\nAbancay: " + MANUAL["Abancay"]
         if state["news"]:
             text += "\n\n" + news_text(state["news"])
         send_telegram(cfg, text)
