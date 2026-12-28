@@ -91,6 +91,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/161822440/aire-acondicionado-sole-split-12000-btu-frio-calor-5-modos-control-remoto-solair021-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/161822448/aire-acondicionado-sole-split-12000-btu-frio-calor-5-modos-control-remoto-solair021-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/161822465/aire-acondicionado-sole-split-12000-btu-frio-calor-5-modos-control-remoto-solair021-modelo-nuevo",
+   "https://www.falabella.com.pe/falabella-pe/product/161829897/aire-acondicionado-portatil-miray-9000-btu-aire-aap-095",
    "https://www.falabella.com.pe/falabella-pe/product/161860628/aire-acondicionado-mabe-inverter-12000-btu-220v-blanco-mmi12cdbwcc32dc1",
    "https://www.falabella.com.pe/falabella-pe/product/161869378/aire-acondicionado-portatil-miray-aap-095-de-9000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/161874282/aire-acondicionado-12000-btu-mabe-inverter-220v-blanco-mmi12cdbwcc32dc1",
@@ -1047,8 +1048,15 @@
   "Wong": []
  },
  "heartbeat": "2026-12-28 14",
- "ml_last": 1798483217.9945118,
- "news": [],
+ "ml_last": 1798486825.7609816,
+ "news": [
+  [
+   "Falabella",
+   "Aire Acondicionado Portatil 9000 BTU Aire Aap-095",
+   4299.0,
+   "https://www.falabella.com.pe/falabella-pe/product/161829897/aire-acondicionado-portatil-miray-9000-btu-aire-aap-095"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
