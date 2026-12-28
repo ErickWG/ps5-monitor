@@ -1001,7 +1001,8 @@
    "https://www.sodimac.com.pe/sodimac-pe/articulo/139521892/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158531842/aire-acondicionado-windfree-24k-btu-frio-calor-ar60h24c1dw-pe?exp=so_com",
-   "https://www.sodimac.com.pe/sodimac-pe/articulo/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe?exp=so_com"
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com"
   ],
   "Sole": [],
   "Tailoy": [],
@@ -1054,7 +1055,14 @@
  },
  "heartbeat": "2026-12-28 18",
  "ml_last": 1798497660.6220012,
- "news": [],
+ "news": [
+  [
+   "Sodimac",
+   "Aire Acondicionado Split REFRICOOL Convencional ON-OFF 12000 BTU 220V AUS-12C63AA7-702 OPEN BOX",
+   2999.9,
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
