@@ -383,6 +383,7 @@
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-de-14000-btu-inverter-frio-solo-1000761039/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter-1002085163/p",
+   "https://www.oechsle.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1002150669/p",
    "https://www.oechsle.pe/aire-acondicionado-split-sole-solair021-de-12000-btu-1002145245/p"
   ],
   "Plaza Vea": [
@@ -939,6 +940,7 @@
    "https://www.promart.pe/aire-acondicionado-split-khone-kms-12k-r410a-12000-btu-h-blanco-156217/p",
    "https://www.promart.pe/aire-acondicionado-split-khone-kms-18k-r410a-18000-btu-h-blanco-156225/p",
    "https://www.promart.pe/aire-acondicionado-split-khone-kms-24k-r410a-24000-btu-h-blanco-156222/p",
+   "https://www.promart.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1001716826/p",
    "https://www.promart.pe/aire-acondicionado-split-mabe-mmt09cdbwccc1-9000-btu/p",
    "https://www.promart.pe/aire-acondicionado-split-pared-york-r410a-18000-btu-h-blanco-158639/p",
    "https://www.promart.pe/aire-acondicionado-split-pared-york-r410a-24000-btu-h-blanco-158638/p",
@@ -1035,7 +1037,20 @@
  },
  "heartbeat": "2026-12-28 12",
  "ml_last": 1798476019.056119,
- "news": [],
+ "news": [
+  [
+   "Oechsle",
+   "Aire Acondicionado Split Mabe Inverter 12000 BTU 220V Blanco",
+   6499.0,
+   "https://www.oechsle.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1002150669/p"
+  ],
+  [
+   "Promart",
+   "Aire Acondicionado Split Mabe Inverter 12000 BTU 220V Blanco",
+   6499.0,
+   "https://www.promart.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1001716826/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
