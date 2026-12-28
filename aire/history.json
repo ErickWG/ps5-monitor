@@ -107,6 +107,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162080170/aire-acondicionado-portatil-oster-os-pacpor1210fwe-de-12000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/162080387/aire-acondicionado-portatil-oster-os-pacpor1412fwe-de-14000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/162080730/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
+   "https://www.falabella.com.pe/falabella-pe/product/162085478/aire-acondicionado-portatil-oster-12000-btu-frio-calor-wifi-pacpor1210fwe",
    "https://www.falabella.com.pe/falabella-pe/product/162087370/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio-calor-deshumidificador",
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
@@ -1040,6 +1041,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162080170/aire-acondicionado-portatil-oster-os-pacpor1210fwe-de-12000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/162080387/aire-acondicionado-portatil-oster-os-pacpor1412fwe-de-14000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/162080730/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
+   "https://www.falabella.com.pe/falabella-pe/product/162085478/aire-acondicionado-portatil-oster-12000-btu-frio-calor-wifi-pacpor1210fwe",
    "https://www.falabella.com.pe/falabella-pe/product/162087370/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio-calor-deshumidificador",
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
@@ -1049,7 +1051,20 @@
  },
  "heartbeat": "2026-12-28 15",
  "ml_last": 1798486825.7609816,
- "news": [],
+ "news": [
+  [
+   "Falabella",
+   "Aire Acondicionado Portátil 12000 BTU Frío / Calor WiFi PACPOR1210FWE",
+   7999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162085478/aire-acondicionado-portatil-oster-12000-btu-frio-calor-wifi-pacpor1210fwe"
+  ],
+  [
+   "Tottus",
+   "Aire Acondicionado Portátil 12000 BTU Frío / Calor WiFi PACPOR1210FWE",
+   7999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162085478/aire-acondicionado-portatil-oster-12000-btu-frio-calor-wifi-pacpor1210fwe"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
