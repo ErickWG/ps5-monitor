@@ -112,6 +112,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162175010/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
+   "https://www.falabella.com.pe/falabella-pe/product/162184880/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio",
    "https://www.falabella.com.pe/falabella-pe/product/162202359/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162202676/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162202764/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
@@ -1083,7 +1084,14 @@
  },
  "heartbeat": "2026-12-28 23",
  "ml_last": 1798515617.8539524,
- "news": [],
+ "news": [
+  [
+   "Falabella",
+   "Aire Acondicionado Minisplit Inverter 1.5 Ton 18000 BTU Sólo Frío",
+   4999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162184880/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
