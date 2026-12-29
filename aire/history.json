@@ -396,22 +396,27 @@
   ],
   "Metro": [],
   "Oechsle": [
+   "https://www.oechsle.pe/aire-acondicionado-de-pared-mabe-9000-btu-modelo-mmt09cdbwcc32ec1-1002153011/p",
    "https://www.oechsle.pe/aire-acondicionado-efficient-inverter-frio-12-000-btu-electrolux-eaix12f2mdaxw-1002040111/p",
    "https://www.oechsle.pe/aire-acondicionado-efficient-inverter-frio-18-000-btu-electrolux-eaix18f2mdaxw-1002040157/p",
    "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j12d1an-split-12000-btu-1002152729/p",
    "https://www.oechsle.pe/aire-acondicionado-lg-split-de-12000-btu-h-inverter-frio-solo-con-wifi-1000933858/p",
    "https://www.oechsle.pe/aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-con-wifi-1000933583/p",
    "https://www.oechsle.pe/aire-acondicionado-mabe-inverter-12000-btu-220v-blanco-mmi12cdbwcc32dc1-1002152734/p",
+   "https://www.oechsle.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-1002153014/p",
    "https://www.oechsle.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-1002152915/p",
+   "https://www.oechsle.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1002152943/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-de-14000-btu-inverter-frio-solo-1000761039/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter-1002085163/p",
+   "https://www.oechsle.pe/aire-acondicionado-portatil-oster-12000-btu-frio---calor-wifi-pacpor1210fwe-1002152963/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-12-000-btu-wf-in-frio-caliente-3256060/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-12-000btu-wf-in-solo-frio-3256063/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-18-000-btu-wf-in-solo-frio-3256066/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-frio-caliente-3256064/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-solo-frio-3256067/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32--mmt12cdbwcc32ec1-1002136470/p",
+   "https://www.oechsle.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-1002152993/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1002150669/p",
    "https://www.oechsle.pe/aire-acondicionado-split-sole-solair021-de-12000-btu-1002145245/p"
   ],
@@ -1100,7 +1105,38 @@
  },
  "heartbeat": "2026-12-29 01",
  "ml_last": 1798522816.5844882,
- "news": [],
+ "news": [
+  [
+   "Oechsle",
+   "Aire Acondicionado Mabe Split 9000 BTU Frío 220V Modelo MMT09CDBWCC32EC1",
+   6099.0,
+   "https://www.oechsle.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-1002153014/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado de Pared Mabe 9000 BTU Modelo MMT09CDBWCC32EC1",
+   5499.0,
+   "https://www.oechsle.pe/aire-acondicionado-de-pared-mabe-9000-btu-modelo-mmt09cdbwcc32ec1-1002153011/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Split Mabe 9000 BTU Solo Frío 220V ECO R32 Blanco MMT09CDBWCC32EC1",
+   4199.0,
+   "https://www.oechsle.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-1002152993/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Portátil Oster 12000 BTU Frío - Calor WiFi PACPOR1210FWE",
+   7999.0,
+   "https://www.oechsle.pe/aire-acondicionado-portatil-oster-12000-btu-frio---calor-wifi-pacpor1210fwe-1002152963/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Oster Portátil 12000 BTU 3 en 1 Frío - Calor - Deshumidificador",
+   8299.0,
+   "https://www.oechsle.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1002152943/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
