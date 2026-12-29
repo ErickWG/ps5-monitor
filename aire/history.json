@@ -331,12 +331,15 @@
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-artcool-inverter/vr122h9/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/im122h1/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/im182h1/",
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/im242h1/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/va122ht/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/va182ct/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/va182ht/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/va242ct/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/va242ht/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vl122h1/",
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vl182h1/",
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vl242h1/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vm122ct/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vm123ht/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vm182ct/",
@@ -1069,6 +1072,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162087370/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio-calor-deshumidificador",
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
+   "https://www.falabella.com.pe/falabella-pe/product/162175010/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162202359/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162202676/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
@@ -1084,6 +1088,30 @@
    "Aire Acondicionado Portátil 14,000 BTU Frío y Calor AAP-146FCI Blanco - Modelo Nuevo",
    10797.0,
    "https://www.falabella.com.pe/falabella-pe/product/162202676/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo"
+  ],
+  [
+   "Tottus",
+   "Aire Acondicionado Portátil 14,000 BTU Frío y Calor AAP-146FCI Blanco - Modelo Nuevo",
+   5399.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162175010/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo"
+  ],
+  [
+   "LG",
+   "ODM Inverter, Aire Acondicionado Single Split 24000 BTU, Función Frío/Calor. IM242H1",
+   0,
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/im242h1/"
+  ],
+  [
+   "LG",
+   "ARTCOOL™ AI, Aire Acondicionado Single Split Inverter 24000 BTU, Función Frío/Calor VL242H1",
+   0,
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vl242h1/"
+  ],
+  [
+   "LG",
+   "ARTCOOL™ AI, Aire Acondicionado Single Split Inverter 18000 BTU, Función Frío/Calor VL182H1",
+   0,
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/vl182h1/"
   ]
  ],
  "prices": {
