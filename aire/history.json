@@ -86,6 +86,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/160300153/aire-acondicionado-mabe-split-9000-btu-solo-frio-eco-mmt09cdbwcc32ec1-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
    "https://www.falabella.com.pe/falabella-pe/product/160333689/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
+   "https://www.falabella.com.pe/falabella-pe/product/160334222/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
    "https://www.falabella.com.pe/falabella-pe/product/160508584/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter",
    "https://www.falabella.com.pe/falabella-pe/product/160575860/aire-acondicionado-portatil-sole-solair011-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/160576180/aire-acondicionado-portatil-sole-solair011-de-9000-btu",
@@ -441,7 +442,9 @@
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32--mmt12cdbwcc32ec1-1002136470/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-1002152993/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1002150669/p",
-   "https://www.oechsle.pe/aire-acondicionado-split-sole-solair021-de-12000-btu-1002145245/p"
+   "https://www.oechsle.pe/aire-acondicionado-split-sole-solair-022-12000-btu-sole-1002136603/p",
+   "https://www.oechsle.pe/aire-acondicionado-split-sole-solair021-de-12000-btu-1002145245/p",
+   "https://www.oechsle.pe/aire-acondicionado-split-sole-solair023-18000-btu-1002136617/p"
   ],
   "Plaza Vea": [
    "https://www.plazavea.com.pe/-oster-climatizador-de-ambiente-portatil-12000-btu-os-pacpor1210fwe-102519001/p",
@@ -1089,6 +1092,7 @@
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/159298295/aire-acondicionado-12000-btu-blanco?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/160334222/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/160645469/aire-acondicionado-portatil-sole-solair012-de-12000-btu?exp=so_com"
   ],
   "Sole": [],
@@ -1176,6 +1180,30 @@
    "Aire Acondicionado Sole Portatil 12Kbtu SOLAIR012",
    0,
    "https://www.plazavea.com.pe/aire-acondicionado-sole-portatil-12kbtu-solair012-101923692/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado INVERTER SOLE 12000 BTU SOLAIR 022",
+   7999.0,
+   "https://www.oechsle.pe/aire-acondicionado-split-sole-solair-022-12000-btu-sole-1002136603/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado INVERTER 18000 BTU SOLE Split SOLAIR023",
+   8999.0,
+   "https://www.oechsle.pe/aire-acondicionado-split-sole-solair023-18000-btu-1002136617/p"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Split REFRICOOL Convencional ON-OFF 12000 BTU 220V AUS-12C63AA7-702 OPEN BOX",
+   2999.9,
+   "https://www.falabella.com.pe/falabella-pe/product/160334222/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702"
+  ],
+  [
+   "Sodimac",
+   "Aire Acondicionado Split REFRICOOL Convencional ON-OFF 12000 BTU 220V AUS-12C63AA7-702 OPEN BOX",
+   2999.9,
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/160334222/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com"
   ]
  ],
  "prices": {
