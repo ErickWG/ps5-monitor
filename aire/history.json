@@ -390,6 +390,11 @@
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-de-14000-btu-inverter-frio-solo-1000761039/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter-1002085163/p",
+   "https://www.oechsle.pe/aire-acondicionado-samsung-12-000-btu-wf-in-frio-caliente-3256060/p",
+   "https://www.oechsle.pe/aire-acondicionado-samsung-12-000btu-wf-in-solo-frio-3256063/p",
+   "https://www.oechsle.pe/aire-acondicionado-samsung-18-000-btu-wf-in-solo-frio-3256066/p",
+   "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-frio-caliente-3256064/p",
+   "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-solo-frio-3256067/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32--mmt12cdbwcc32ec1-1002136470/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1002150669/p",
    "https://www.oechsle.pe/aire-acondicionado-split-sole-solair021-de-12000-btu-1002145245/p"
@@ -1055,8 +1060,39 @@
   "Wong": []
  },
  "heartbeat": "2026-12-28 19",
- "ml_last": 1798501218.5343838,
- "news": [],
+ "ml_last": 1798504819.5841253,
+ "news": [
+  [
+   "Oechsle",
+   "Aire Acondicionado Samsung 24,000 BTU WF In Solo Frío",
+   3659.0,
+   "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-solo-frio-3256067/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Samsung 18,000 BTU WF In Solo Frío",
+   3059.0,
+   "https://www.oechsle.pe/aire-acondicionado-samsung-18-000-btu-wf-in-solo-frio-3256066/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Samsung 12,000BTU WF In Solo Frío",
+   2869.0,
+   "https://www.oechsle.pe/aire-acondicionado-samsung-12-000btu-wf-in-solo-frio-3256063/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Samsung 12,000 BTU WF In Frío-Caliente",
+   2799.0,
+   "https://www.oechsle.pe/aire-acondicionado-samsung-12-000-btu-wf-in-frio-caliente-3256060/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Samsung 24,000 BTU WF In Frío-Caliente",
+   3999.0,
+   "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-frio-caliente-3256064/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
