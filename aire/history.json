@@ -415,7 +415,9 @@
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-de-14000-btu-inverter-frio-solo-1000761039/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter-1002085163/p",
+   "https://www.oechsle.pe/aire-acondicionado-portatil-oster-12-000-btu-os-pacpor1210fwe-blanco-1002076747/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-oster-12000-btu-frio---calor-wifi-pacpor1210fwe-1002152963/p",
+   "https://www.oechsle.pe/aire-acondicionado-portatil-oster-14-000-btu-os-pacpor1412fwe-blanco-1002076708/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-12-000-btu-wf-in-frio-caliente-3256060/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-12-000btu-wf-in-solo-frio-3256063/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-18-000-btu-wf-in-solo-frio-3256066/p",
@@ -1137,6 +1139,18 @@
    "Aire Acondicionado Portátil Miray AAP-125 de 12000 BTU",
    6999.0,
    "https://www.promart.pe/aire-acondicionado-portatil-miray-aap-125-de-12000-btu-1001716633/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Portátil Oster 12 000 BTU OS-PACPOR1210FWE Blanco",
+   8999.0,
+   "https://www.oechsle.pe/aire-acondicionado-portatil-oster-12-000-btu-os-pacpor1210fwe-blanco-1002076747/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado Portátil Oster 14 000 BTU OS-PACPOR1412FWE Blanco",
+   9999.0,
+   "https://www.oechsle.pe/aire-acondicionado-portatil-oster-14-000-btu-os-pacpor1412fwe-blanco-1002076708/p"
   ]
  ],
  "prices": {
