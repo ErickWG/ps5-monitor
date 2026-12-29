@@ -74,6 +74,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/139497522/DUALCOOL-Aire-Acondicionado-Inverter-18000-BTU-Funcion-solo-frio",
    "https://www.falabella.com.pe/falabella-pe/product/139521854/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio",
    "https://www.falabella.com.pe/falabella-pe/product/139521892/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio",
+   "https://www.falabella.com.pe/falabella-pe/product/149624626/Aire-Acondicionado-Portatil-Inverter-14000btuh-Lp1419ivsm",
    "https://www.falabella.com.pe/falabella-pe/product/157435709/aire-acondicionado-mabe-inverter-9000btu-mmi09cdbwcc32dc1",
    "https://www.falabella.com.pe/falabella-pe/product/157435822/aire-acondicionado-mabe-tradicional-9000btu-mmt09cdbwcc32ec1",
    "https://www.falabella.com.pe/falabella-pe/product/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe",
@@ -1055,6 +1056,7 @@
    "https://www.sodimac.com.pe/sodimac-pe/articulo/139497522/DUALCOOL-Aire-Acondicionado-Inverter-18000-BTU-Funcion-solo-frio?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/139521854/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/139521892/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/149624626/Aire-Acondicionado-Portatil-Inverter-14000btuh-Lp1419ivsm?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158531842/aire-acondicionado-windfree-24k-btu-frio-calor-ar60h24c1dw-pe?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe?exp=so_com",
@@ -1126,7 +1128,7 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-29 10",
+ "heartbeat": "2026-12-29 11",
  "ml_last": 1798558832.3108742,
  "news": [],
  "prices": {
