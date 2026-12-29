@@ -1098,52 +1098,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-29 00",
+ "heartbeat": "2026-12-29 01",
  "ml_last": 1798522816.5844882,
- "news": [
-  [
-   "Tottus",
-   "Aire Acondicionado Tipo Split 12,000 BTU Inverter",
-   2599.9,
-   "https://www.falabella.com.pe/falabella-pe/product/159298295/aire-acondicionado-12000-btu-blanco"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado Split REFRICOOL Convencional ON-OFF 12000 BTU 220V AUS-12C63AA7-702 OPEN BOX",
-   2999.9,
-   "https://www.falabella.com.pe/falabella-pe/product/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado Split REFRICOOL Convencional ON-OFF 12000 BTU 220V AUS-12C63AA7-702 OPEN BOX",
-   2999.9,
-   "https://www.falabella.com.pe/falabella-pe/product/160333689/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702"
-  ],
-  [
-   "Tottus",
-   "AIRE ACONDICIONADO PORTATIL 9,000 BTU APP095",
-   5499.0,
-   "https://www.falabella.com.pe/falabella-pe/product/162192646/aire-acondicionado-portatil-miray-9-000-btu-app095"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado Portatil 9000 BTU AAP-095 Blanco",
-   3999.0,
-   "https://www.falabella.com.pe/falabella-pe/product/162194651/aire-acondicionado-portatil-miray-9000-btu-aap-095-blanco"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado Portatil 9000 BTU AAP-095 Blanco",
-   3999.0,
-   "https://www.falabella.com.pe/falabella-pe/product/162195876/aire-acondicionado-portatil-miray-9000-btu-aap-095-blanco"
-  ],
-  [
-   "Tottus",
-   "Aire Acondicionado Portatil 9000 BTU AAP-095 Blanco",
-   3999.0,
-   "https://www.falabella.com.pe/falabella-pe/product/162193290/aire-acondicionado-portatil-miray-9000-btu-aap-095-blanco"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
