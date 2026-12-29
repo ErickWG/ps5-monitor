@@ -1142,40 +1142,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-29 12",
+ "heartbeat": "2026-12-29 13",
  "ml_last": 1798566020.2707958,
- "news": [
-  [
-   "FireCold",
-   "Aire Acondicionado McQuay Split Pared Serie T 24000 BTU/H Inverter Frío Solo R32",
-   0,
-   "https://firecoldperu.com/product/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-h-inverter-frio-solo-r32/"
-  ],
-  [
-   "Falabella",
-   "AIRE ACONDICIONADO PORTÁTIL 9000 BTU-AAP095",
-   5999.0,
-   "https://www.falabella.com.pe/falabella-pe/product/162230660/aire-acondicionado-portatil-miray-9000-btu-aap095"
-  ],
-  [
-   "Falabella",
-   "Aire Acondicionado Portátil 9000 BTU-AAP095",
-   4999.0,
-   "https://www.falabella.com.pe/falabella-pe/product/162230501/aire-acondicionado-portatil-miray-9000-btu-aap095"
-  ],
-  [
-   "Falabella",
-   "Aire Acondicionado Portátil AAP-095 9000 BTU",
-   4499.0,
-   "https://www.falabella.com.pe/falabella-pe/product/162230045/aire-acondicionado-portatil-miray-aap-095-9000-btu"
-  ],
-  [
-   "Falabella",
-   "Aire Acondicionado Inverter 220v 9000 BTU Blanco - MMI09CDBWCC32DC1",
-   2999.0,
-   "https://www.falabella.com.pe/falabella-pe/product/80230074/aa-inverter-9000-btu-mmi09cdbw"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
