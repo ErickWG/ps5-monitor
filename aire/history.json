@@ -949,6 +949,7 @@
    "https://www.promart.pe/aire-acondicionado-portatil-ospacpor1412fwe-oster/p",
    "https://www.promart.pe/aire-acondicionado-samsung-12000-btu-wf-in-frio-caliente-1001689173/p",
    "https://www.promart.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-1001689176/p",
+   "https://www.promart.pe/aire-acondicionado-samsung-18000-btu-wf-in-solo-frio-1001689180/p",
    "https://www.promart.pe/aire-acondicionado-samsung-24000-btu-wf-in-solo-frio-1001689171/p",
    "https://www.promart.pe/aire-acondicionado-sole-split-inverter-wifi-12000-btu-3120solair013-167758/p",
    "https://www.promart.pe/aire-acondicionado-sole-split-inverter-wifi-18000-btu-3120solair014-167757/p",
@@ -1006,6 +1007,7 @@
    "https://www.shopstar.pe/aire-acondicionado-portatil-lg-14-000-btu-inverter-frio-solo-292030-1856-1856/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-12000-btu-wf-in-frio-caliente-16887307/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-16886511/p",
+   "https://www.shopstar.pe/aire-acondicionado-samsung-18000-btu-wf-in-solo-frio-16886489/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-24000-btu-wf-in-solo-frio-16887063/p",
    "https://www.shopstar.pe/dualcool-aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-1856/p"
   ],
@@ -1067,14 +1069,34 @@
    "https://www.falabella.com.pe/falabella-pe/product/162087370/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio-calor-deshumidificador",
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
+   "https://www.falabella.com.pe/falabella-pe/product/162202359/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/883913717/aire-acondicion-pe-14chpa"
   ],
   "Wong": []
  },
  "heartbeat": "2026-12-28 21",
- "ml_last": 1798508418.442735,
- "news": [],
+ "ml_last": 1798512029.9512699,
+ "news": [
+  [
+   "Promart",
+   "Aire Acondicionado Samsung 18,000 BTU WF In Solo Frío",
+   3059.0,
+   "https://www.promart.pe/aire-acondicionado-samsung-18000-btu-wf-in-solo-frio-1001689180/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Samsung 18,000 BTU WF In Solo Frío",
+   3059.0,
+   "https://www.shopstar.pe/aire-acondicionado-samsung-18000-btu-wf-in-solo-frio-16886489/p"
+  ],
+  [
+   "Tottus",
+   "Aire Acondicionado Portátil 14,000 BTU Frío y Calor AAP-146FCI Blanco - Modelo Nuevo",
+   5399.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162202359/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
