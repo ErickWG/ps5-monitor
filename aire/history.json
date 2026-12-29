@@ -136,6 +136,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162230501/aire-acondicionado-portatil-miray-9000-btu-aap095",
    "https://www.falabella.com.pe/falabella-pe/product/162230660/aire-acondicionado-portatil-miray-9000-btu-aap095",
    "https://www.falabella.com.pe/falabella-pe/product/80230074/aa-inverter-9000-btu-mmi09cdbw",
+   "https://www.falabella.com.pe/falabella-pe/product/80230078/aa-inverter-12000-btu-mmi12cdb",
    "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/883913717/aire-acondicion-pe-14chpa"
   ],
@@ -1144,7 +1145,14 @@
  },
  "heartbeat": "2026-12-29 13",
  "ml_last": 1798566020.2707958,
- "news": [],
+ "news": [
+  [
+   "Falabella",
+   "Aire Acondicionado Inverter 220V 12000 BTU Blanco - MMI12CDBWCC32DC1",
+   3499.0,
+   "https://www.falabella.com.pe/falabella-pe/product/80230078/aa-inverter-12000-btu-mmi12cdb"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
