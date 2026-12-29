@@ -135,6 +135,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162230045/aire-acondicionado-portatil-miray-aap-095-9000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/162230501/aire-acondicionado-portatil-miray-9000-btu-aap095",
    "https://www.falabella.com.pe/falabella-pe/product/162230660/aire-acondicionado-portatil-miray-9000-btu-aap095",
+   "https://www.falabella.com.pe/falabella-pe/product/80230074/aa-inverter-9000-btu-mmi09cdbw",
    "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/883913717/aire-acondicion-pe-14chpa"
   ],
@@ -1142,7 +1143,7 @@
   "Wong": []
  },
  "heartbeat": "2026-12-29 12",
- "ml_last": 1798562417.921558,
+ "ml_last": 1798566020.2707958,
  "news": [
   [
    "FireCold",
@@ -1167,6 +1168,12 @@
    "Aire Acondicionado Portátil AAP-095 9000 BTU",
    4499.0,
    "https://www.falabella.com.pe/falabella-pe/product/162230045/aire-acondicionado-portatil-miray-aap-095-9000-btu"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Inverter 220v 9000 BTU Blanco - MMI09CDBWCC32DC1",
+   2999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/80230074/aa-inverter-9000-btu-mmi09cdbw"
   ]
  ],
  "prices": {
