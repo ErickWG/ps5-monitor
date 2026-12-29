@@ -417,10 +417,13 @@
    "https://www.oechsle.pe/aire-acondicionado-efficient-inverter-frio-12-000-btu-electrolux-eaix12f2mdaxw-1002040111/p",
    "https://www.oechsle.pe/aire-acondicionado-efficient-inverter-frio-18-000-btu-electrolux-eaix18f2mdaxw-1002040157/p",
    "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j12d1an-split-12000-btu-1002152729/p",
+   "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j18d1an-split-18000-btu-1002157243/p",
+   "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j24d1an-split-24000-btu-1002157149/p",
    "https://www.oechsle.pe/aire-acondicionado-lg-split-de-12000-btu-h-inverter-frio-solo-con-wifi-1000933858/p",
    "https://www.oechsle.pe/aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-con-wifi-1000933583/p",
    "https://www.oechsle.pe/aire-acondicionado-mabe-inverter-12000-btu-220v-blanco-mmi12cdbwcc32dc1-1002152734/p",
    "https://www.oechsle.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-1002153014/p",
+   "https://www.oechsle.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-1002157214/p",
    "https://www.oechsle.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-1002152915/p",
    "https://www.oechsle.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1002152943/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
@@ -1148,7 +1151,26 @@
  },
  "heartbeat": "2026-12-29 17",
  "ml_last": 1798580420.5938058,
- "news": [],
+ "news": [
+  [
+   "Oechsle",
+   "Aire Acondicionado INVERTER Samsung AR40J18D1AN Split 18000 BTU",
+   8999.0,
+   "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j18d1an-split-18000-btu-1002157243/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado McQuay Split Pared Serie T 24000 BTU Inverter Frío Solo R32",
+   7999.0,
+   "https://www.oechsle.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-1002157214/p"
+  ],
+  [
+   "Oechsle",
+   "Aire Acondicionado INVERTER Samsung AR40J24D1AN Split 24000 BTU",
+   9999.0,
+   "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j24d1an-split-24000-btu-1002157149/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
