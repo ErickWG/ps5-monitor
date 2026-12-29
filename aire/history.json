@@ -94,6 +94,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/161176514/aire-acondicionado-portatil-sole-12000-btu-solair012",
    "https://www.falabella.com.pe/falabella-pe/product/161274233/aire-acondicionado-split-mabe-12000-btu-220v-r32-mmt12cdbwcc32ec1",
    "https://www.falabella.com.pe/falabella-pe/product/161354586/aire-acondicionado-split-sole-solair023-18000-btu",
+   "https://www.falabella.com.pe/falabella-pe/product/161491257/aire-acondicionado-portatil-sole-solair011-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/161491258/aire-acondicionado-split-sole-18000-btu-solo-frio-solair010v2-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/161548339/aire-acondicionado-split-sole-solair021-de-12000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/161634974/aire-acondicionado-split-sole-12000-btu-solair021",
@@ -1145,22 +1146,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-29 16",
+ "heartbeat": "2026-12-29 17",
  "ml_last": 1798580420.5938058,
- "news": [
-  [
-   "Promart",
-   "Aire Acondicionado Portátil Recco 9000 BTU Frío PE09CPA SL2 con Control Remoto y Panel Digital",
-   5999.0,
-   "https://www.promart.pe/aire-acondicionado-portatil-recco-9000-btu-frio-pe09cpa-sl2-con-control-remoto-y-panel-digital-1001702818/p"
-  ],
-  [
-   "Falabella",
-   "Aire Acondicionado Portátil SOLAIR011 – Blanco",
-   7669.0,
-   "https://www.falabella.com.pe/falabella-pe/product/160575860/aire-acondicionado-portatil-sole-solair011-blanco"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
