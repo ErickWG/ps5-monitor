@@ -74,6 +74,8 @@
    "https://www.falabella.com.pe/falabella-pe/product/139497522/DUALCOOL-Aire-Acondicionado-Inverter-18000-BTU-Funcion-solo-frio",
    "https://www.falabella.com.pe/falabella-pe/product/139521854/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio",
    "https://www.falabella.com.pe/falabella-pe/product/139521892/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio",
+   "https://www.falabella.com.pe/falabella-pe/product/157435709/aire-acondicionado-mabe-inverter-9000btu-mmi09cdbwcc32dc1",
+   "https://www.falabella.com.pe/falabella-pe/product/157435822/aire-acondicionado-mabe-tradicional-9000btu-mmt09cdbwcc32ec1",
    "https://www.falabella.com.pe/falabella-pe/product/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe",
    "https://www.falabella.com.pe/falabella-pe/product/158531842/aire-acondicionado-windfree-24k-btu-frio-calor-ar60h24c1dw-pe",
    "https://www.falabella.com.pe/falabella-pe/product/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe",
@@ -83,6 +85,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
    "https://www.falabella.com.pe/falabella-pe/product/160333689/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
    "https://www.falabella.com.pe/falabella-pe/product/160508584/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter",
+   "https://www.falabella.com.pe/falabella-pe/product/161065658/aire-acondicionado-portatil-sole-12000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/161176514/aire-acondicionado-portatil-sole-12000-btu-solair012",
    "https://www.falabella.com.pe/falabella-pe/product/161274233/aire-acondicionado-split-mabe-12000-btu-220v-r32-mmt12cdbwcc32ec1",
    "https://www.falabella.com.pe/falabella-pe/product/161354586/aire-acondicionado-split-sole-solair023-18000-btu",
@@ -463,6 +466,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-daikin-split-inverter-12000-btu-solo-frio-101985378/p",
    "https://www.plazavea.com.pe/aire-acondicionado-daikin-split-inverter-18000-btu-solo-frio-101985524/p",
    "https://www.plazavea.com.pe/aire-acondicionado-daikin-split-inverter-24000-btu-solo-frio-101985382/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-de-pared-mabe-9000-btu-modelo-mmt09cdbwcc32ec1-102539480/p",
    "https://www.plazavea.com.pe/aire-acondicionado-dualcool-con-ai-18000-btu-inverter-solo-frio-102331330/p",
    "https://www.plazavea.com.pe/aire-acondicionado-dualcool-con-ai-inverter-12000-btu-frio-y-calor-102331337/p",
    "https://www.plazavea.com.pe/aire-acondicionado-dualcool-con-ai-inverter-18000-btu-frio-y-calor-102331361/p",
@@ -511,8 +515,11 @@
    "https://www.plazavea.com.pe/aire-acondicionado-imaco-portatil-digital-6500-btu-ac7000-101907116/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-12000btu-mmi12cdbwcc32dc1-102302969/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-9000btu-mmi09cdbwcc32dc1-102302968/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-12000-btu-frio-solo-con-wifi-serie-jl-102539469/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-18000-btu-frio-solo-con-wifi-serie-jl-102539461/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-mabe-220v-12000-btu-mmi12cdbwcc32dc1-blanco-20659556/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-mabe-220v-9000-btu-mmi09cdbwcc32dc1-blanco-20659558/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-mabe-mmi09cdbwcc32dc1-split-de-9000-btu-102539495/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-midea-de-12000-btu-102158255/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-portatil-12000-btu-inverter-101791507/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-samsung-ar40j12d1an-split-12000-btu-102539210/p",
@@ -587,6 +594,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-mabe-mmt12cdbwccbc1-mini-split-12000-btu-blanco-102097029/p",
    "https://www.plazavea.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco-100845005/p",
    "https://www.plazavea.com.pe/aire-acondicionado-mabe-mmt18cdbwccce8-mini-split-18000-btu-blanco-100845006/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-102539392/p",
    "https://www.plazavea.com.pe/aire-acondicionado-mabe-tradicional-12000btu-mmt12cdbwcc32-102519822/p",
    "https://www.plazavea.com.pe/aire-acondicionado-mabe-tradicional-9000-btu-mmt09cdbwccc1-102172767/p",
    "https://www.plazavea.com.pe/aire-acondicionado-mabe-tradicional-de-220v-9000-btu-mmt09cdbwccc1-blanco-20501248/p",
@@ -629,6 +637,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-noblex-nsc18dcw-216bpe-frio-18000btu-20501235/p",
    "https://www.plazavea.com.pe/aire-acondicionado-oster-os-pacpor1210fwe-12000btu-100935675/p",
    "https://www.plazavea.com.pe/aire-acondicionado-oster-os-pacpor1412fwe-100938667/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-102539412/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil--9000-btu-solo-frio-102521785/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil--sole-12000-btu-con-control-remoto-102514546/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-10000-btu-pac-10-101864278/p",
@@ -737,6 +746,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-ospacpor1210fwe-oster-100982807/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-ospacpor1412fwe-oster-100982760/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-oster-12-000-btu-os-pacpor1210fwe-blanco-102467780/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-portatil-oster-12000-btu-frio---calor-wifi-pacpor1210fwe-102539429/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-oster-14-000-btu-os-pacpor1412fwe-blanco-102467477/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-oster-14000-btu-os-pacpor1412fwe-101603082/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-oster-os-pacpor1210fwe-blanco-101787123/p",
@@ -862,6 +872,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-split-lg-smart-inverter-24000-btu-frio--calor-r32---im242h1-ndr0-102435953/p",
    "https://www.plazavea.com.pe/aire-acondicionado-split-lg-vm122c9-4-velocidades-blanco-101043137/p",
    "https://www.plazavea.com.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32--mmt12cdbwcc32ec1-102519729/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-102539415/p",
    "https://www.plazavea.com.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-102539013/p",
    "https://www.plazavea.com.pe/aire-acondicionado-split-mabe-mmt09cdbwccc1-9000-btu-101469834/p",
    "https://www.plazavea.com.pe/aire-acondicionado-split-pared-de-24000-btu-h-lg-artcool-frio-calor-102151279/p",
@@ -1048,6 +1059,8 @@
   "Sole": [],
   "Tailoy": [],
   "Tottus": [
+   "https://tottus.falabella.com.pe/tottus-pe/product/157435709/aire-acondicionado-mabe-inverter-9000btu-mmi09cdbwcc32dc1?exp=tottus",
+   "https://tottus.falabella.com.pe/tottus-pe/product/157435822/aire-acondicionado-mabe-tradicional-9000btu-mmt09cdbwcc32ec1?exp=tottus",
    "https://www.falabella.com.pe/falabella-pe/product/126672754/aire-acondicionado-portatil-lg-de-14-000-btu-inverter-frio-solo",
    "https://www.falabella.com.pe/falabella-pe/product/127198326/aire-acondicionado-portatil-lg-de-14-000-btu-inverter-frio-solo",
    "https://www.falabella.com.pe/falabella-pe/product/139497499/DUALCOOL-Aire-Acondicionado-Inverter-18000-BTU-Funcion-solo-frio",
@@ -1110,7 +1123,86 @@
  },
  "heartbeat": "2026-12-29 02",
  "ml_last": 1798530016.972548,
- "news": [],
+ "news": [
+  [
+   "Plaza Vea",
+   "Aire Acondicionado de Pared Mabe 9000 BTU Modelo MMT09CDBWCC32EC1",
+   5499.0,
+   "https://www.plazavea.com.pe/aire-acondicionado-de-pared-mabe-9000-btu-modelo-mmt09cdbwcc32ec1-102539480/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Portátil Oster 12000 BTU Frío - Calor WiFi PACPOR1210FWE",
+   7999.0,
+   "https://www.plazavea.com.pe/aire-acondicionado-portatil-oster-12000-btu-frio---calor-wifi-pacpor1210fwe-102539429/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Split Mabe 9000 BTU Solo Frío 220V ECO R32 Blanco MMT09CDBWCC32EC1",
+   4199.0,
+   "https://www.plazavea.com.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-102539415/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Oster Portátil 12000 BTU 3 en 1 Frío - Calor - Deshumidificador",
+   8299.0,
+   "https://www.plazavea.com.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-102539412/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Mabe Split 9000 BTU Frío 220V Modelo MMT09CDBWCC32EC1",
+   6099.0,
+   "https://www.plazavea.com.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-102539392/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado INVERTER Mabe MMI09CDBWCC32DC1 Split de 9000 BTU",
+   0,
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-mabe-mmi09cdbwcc32dc1-split-de-9000-btu-102539495/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Inverter Daikin 12000 BTU Frío Solo con Wifi Serie JL",
+   0,
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-12000-btu-frio-solo-con-wifi-serie-jl-102539469/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Inverter Daikin 18000 BTU Frío Solo con Wifi Serie JL",
+   0,
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-18000-btu-frio-solo-con-wifi-serie-jl-102539461/p"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Inverter 9000Btu Mmi09Cdbwcc32Dc1",
+   3099.0,
+   "https://www.falabella.com.pe/falabella-pe/product/157435709/aire-acondicionado-mabe-inverter-9000btu-mmi09cdbwcc32dc1"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Tradicional 9000Btu Mmt09Cdbwcc32Ec1",
+   2999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/157435822/aire-acondicionado-mabe-tradicional-9000btu-mmt09cdbwcc32ec1"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Portátil 12000 BTU",
+   6499.0,
+   "https://www.falabella.com.pe/falabella-pe/product/161065658/aire-acondicionado-portatil-sole-12000-btu"
+  ],
+  [
+   "Tottus",
+   "Aire Acondicionado Inverter 9000Btu Mmi09Cdbwcc32Dc1",
+   3099.0,
+   "https://tottus.falabella.com.pe/tottus-pe/product/157435709/aire-acondicionado-mabe-inverter-9000btu-mmi09cdbwcc32dc1?exp=tottus"
+  ],
+  [
+   "Tottus",
+   "Aire Acondicionado Tradicional 9000Btu Mmt09Cdbwcc32Ec1",
+   2999.0,
+   "https://tottus.falabella.com.pe/tottus-pe/product/157435822/aire-acondicionado-mabe-tradicional-9000btu-mmt09cdbwcc32ec1?exp=tottus"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
