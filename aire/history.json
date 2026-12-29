@@ -197,6 +197,7 @@
    "https://firecoldperu.com/product/aire-acondicionado-lg-techo-36000-btu-h-dual-inverter-frio-solo/",
    "https://firecoldperu.com/product/aire-acondicionado-lg-techo-60000-btu-h-dual-inverter-frio-solo/",
    "https://firecoldperu.com/product/aire-acondicionado-mabe-inverter-220v-9000-btu-blanco/",
+   "https://firecoldperu.com/product/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-h-inverter-frio-solo-r32/",
    "https://firecoldperu.com/product/aire-acondicionado-midea-split-de-12000-btu-convencional-frio-solo/",
    "https://firecoldperu.com/product/aire-acondicionado-midea-split-de-12000-btu-inverter-frio-calor/",
    "https://firecoldperu.com/product/aire-acondicionado-midea-split-de-12000-btu-inverter-frio-solo/",
@@ -1139,7 +1140,14 @@
  },
  "heartbeat": "2026-12-29 12",
  "ml_last": 1798562417.921558,
- "news": [],
+ "news": [
+  [
+   "FireCold",
+   "Aire Acondicionado McQuay Split Pared Serie T 24000 BTU/H Inverter Frío Solo R32",
+   0,
+   "https://firecoldperu.com/product/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-h-inverter-frio-solo-r32/"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
