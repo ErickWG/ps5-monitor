@@ -111,6 +111,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162087370/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio-calor-deshumidificador",
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
+   "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/883913717/aire-acondicion-pe-14chpa"
   ],
   "FireCold": [
@@ -1055,6 +1056,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162087370/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio-calor-deshumidificador",
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
+   "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/883913717/aire-acondicion-pe-14chpa"
   ],
   "Wong": []
@@ -1091,6 +1093,18 @@
    "Aire Acondicionado Samsung 24,000 BTU WF In Frío-Caliente",
    3999.0,
    "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-frio-caliente-3256064/p"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Portátil 9000 Btu Frío Blanco",
+   3999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco"
+  ],
+  [
+   "Tottus",
+   "Aire Acondicionado Portátil 9000 Btu Frío Blanco",
+   3999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco"
   ]
  ],
  "prices": {
