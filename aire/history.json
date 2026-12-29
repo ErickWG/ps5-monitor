@@ -1108,70 +1108,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-29 01",
+ "heartbeat": "2026-12-29 02",
  "ml_last": 1798526416.2597036,
- "news": [
-  [
-   "Oechsle",
-   "Aire Acondicionado Mabe Split 9000 BTU Frío 220V Modelo MMT09CDBWCC32EC1",
-   6099.0,
-   "https://www.oechsle.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-1002153014/p"
-  ],
-  [
-   "Oechsle",
-   "Aire Acondicionado de Pared Mabe 9000 BTU Modelo MMT09CDBWCC32EC1",
-   5499.0,
-   "https://www.oechsle.pe/aire-acondicionado-de-pared-mabe-9000-btu-modelo-mmt09cdbwcc32ec1-1002153011/p"
-  ],
-  [
-   "Oechsle",
-   "Aire Acondicionado Split Mabe 9000 BTU Solo Frío 220V ECO R32 Blanco MMT09CDBWCC32EC1",
-   4199.0,
-   "https://www.oechsle.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-1002152993/p"
-  ],
-  [
-   "Oechsle",
-   "Aire Acondicionado Portátil Oster 12000 BTU Frío - Calor WiFi PACPOR1210FWE",
-   7999.0,
-   "https://www.oechsle.pe/aire-acondicionado-portatil-oster-12000-btu-frio---calor-wifi-pacpor1210fwe-1002152963/p"
-  ],
-  [
-   "Oechsle",
-   "Aire Acondicionado Oster Portátil 12000 BTU 3 en 1 Frío - Calor - Deshumidificador",
-   8299.0,
-   "https://www.oechsle.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1002152943/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado de Pared Mabe 9000 BTU Modelo MMT09CDBWCC32EC1",
-   5499.0,
-   "https://www.promart.pe/aire-acondicionado-de-pared-mabe-9000-btu-modelo-mmt09cdbwcc32ec1-1001717185/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado Mabe Split 9000 BTU Frío 220V Modelo MMT09CDBWCC32EC1",
-   6099.0,
-   "https://www.promart.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-1001717181/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado Portátil Oster 12000 BTU Frío - Calor WiFi PACPOR1210FWE",
-   7999.0,
-   "https://www.promart.pe/aire-acondicionado-portatil-oster-12000-btu-frio---calor-wifi-pacpor1210fwe-1001717187/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado Oster Portátil 12000 BTU 3 en 1 Frío - Calor - Deshumidificador",
-   8299.0,
-   "https://www.promart.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1001717217/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado Split Mabe 9000 BTU Solo Frío 220V ECO R32 Blanco MMT09CDBWCC32EC1",
-   4199.0,
-   "https://www.promart.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-1001717216/p"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
