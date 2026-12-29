@@ -996,6 +996,7 @@
   ],
   "Shopstar": [
    "https://www.shopstar.pe/aire-acondicionado-portatil-lg-14-000-btu-inverter-frio-solo-292030-1856-1856/p",
+   "https://www.shopstar.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-16886511/p",
    "https://www.shopstar.pe/dualcool-aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-1856/p"
   ],
   "Sodimac": [
@@ -1063,7 +1064,14 @@
  },
  "heartbeat": "2026-12-28 20",
  "ml_last": 1798504819.5841253,
- "news": [],
+ "news": [
+  [
+   "Shopstar",
+   "Aire Acondicionado Samsung 12,000BTU WF In Solo Frío",
+   2869.0,
+   "https://www.shopstar.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-16886511/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
