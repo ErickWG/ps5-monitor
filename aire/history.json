@@ -132,6 +132,9 @@
    "https://www.falabella.com.pe/falabella-pe/product/162202359/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162202676/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162202764/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
+   "https://www.falabella.com.pe/falabella-pe/product/162230045/aire-acondicionado-portatil-miray-aap-095-9000-btu",
+   "https://www.falabella.com.pe/falabella-pe/product/162230501/aire-acondicionado-portatil-miray-9000-btu-aap095",
+   "https://www.falabella.com.pe/falabella-pe/product/162230660/aire-acondicionado-portatil-miray-9000-btu-aap095",
    "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/883913717/aire-acondicion-pe-14chpa"
   ],
@@ -1146,6 +1149,24 @@
    "Aire Acondicionado McQuay Split Pared Serie T 24000 BTU/H Inverter Frío Solo R32",
    0,
    "https://firecoldperu.com/product/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-h-inverter-frio-solo-r32/"
+  ],
+  [
+   "Falabella",
+   "AIRE ACONDICIONADO PORTÁTIL 9000 BTU-AAP095",
+   5999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162230660/aire-acondicionado-portatil-miray-9000-btu-aap095"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Portátil 9000 BTU-AAP095",
+   4999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162230501/aire-acondicionado-portatil-miray-9000-btu-aap095"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado Portátil AAP-095 9000 BTU",
+   4499.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162230045/aire-acondicionado-portatil-miray-aap-095-9000-btu"
   ]
  ],
  "prices": {
