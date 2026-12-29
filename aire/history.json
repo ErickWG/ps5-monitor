@@ -1070,6 +1070,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162134758/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162134905/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/162202359/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
+   "https://www.falabella.com.pe/falabella-pe/product/162202676/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/883913717/aire-acondicion-pe-14chpa"
   ],
@@ -1077,7 +1078,14 @@
  },
  "heartbeat": "2026-12-28 22",
  "ml_last": 1798512029.9512699,
- "news": [],
+ "news": [
+  [
+   "Tottus",
+   "Aire Acondicionado Portátil 14,000 BTU Frío y Calor AAP-146FCI Blanco - Modelo Nuevo",
+   10797.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162202676/aire-acondicionado-portatil-miray-14-000-btu-frio-y-calor-aap-146fci-blanco-modelo-nuevo"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
