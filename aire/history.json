@@ -705,6 +705,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-chigo-de-12000-btu-h-convencional-frio-solo-101137222/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-chigo-de-14000-btu-h-convencional-frio-solo-101137223/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-control-remoto-imaco-ac6584-102409728/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-portatil-de-12000-btu-electrolux-eap12a2tscrw-blanco-100939561/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-digital-12000-btu-imaco-ac1263-101508710/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-digital-12000-btu-imaco-ac1263-101956838/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-digital-6500-btu-ac7000-imaco-101873963/p",
@@ -1152,46 +1153,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-29 17",
+ "heartbeat": "2026-12-29 18",
  "ml_last": 1798584017.5571313,
- "news": [
-  [
-   "Oechsle",
-   "Aire Acondicionado INVERTER Samsung AR40J18D1AN Split 18000 BTU",
-   8999.0,
-   "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j18d1an-split-18000-btu-1002157243/p"
-  ],
-  [
-   "Oechsle",
-   "Aire Acondicionado McQuay Split Pared Serie T 24000 BTU Inverter Frío Solo R32",
-   7999.0,
-   "https://www.oechsle.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-1002157214/p"
-  ],
-  [
-   "Oechsle",
-   "Aire Acondicionado INVERTER Samsung AR40J24D1AN Split 24000 BTU",
-   9999.0,
-   "https://www.oechsle.pe/aire-acondicionado-inverter-samsung-ar40j24d1an-split-24000-btu-1002157149/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado McQuay Split Pared Serie T 24000 BTU Inverter Frío Solo R32",
-   7999.0,
-   "https://www.promart.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-1001717337/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado INVERTER Samsung AR40J18D1AN Split 18000 BTU",
-   8999.0,
-   "https://www.promart.pe/aire-acondicionado-inverter-samsung-ar40j18d1an-split-18000-btu-1001717293/p"
-  ],
-  [
-   "Promart",
-   "Aire Acondicionado INVERTER Samsung AR40J24D1AN Split 24000 BTU",
-   9999.0,
-   "https://www.promart.pe/aire-acondicionado-inverter-samsung-ar40j24d1an-split-24000-btu-1001717292/p"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
