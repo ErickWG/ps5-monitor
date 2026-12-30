@@ -1125,6 +1125,9 @@
    "https://www.sodimac.com.pe/sodimac-pe/articulo/143366230/aire-acondicionado-split-inverter-12000-frio-caliente-wi-fi?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/149624626/Aire-Acondicionado-Portatil-Inverter-14000btuh-Lp1419ivsm?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/153743921/aire-acondicionado-split-18000-btu-on-off?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/155197458/aire-acondicionado-samsung-12-000btuh-bespoke-ai-windfree-frio-ar60h12c1dwpe?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/155197474/aire-acondicionado-samsung-18-000btuh-bespoke-ai-windfree-frio-ar60h18c1dwpe?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/155197480/aire-acondicionado-samsung-24-000-btuh-bespoke-ai-windfree-frio-calor-ar60h24c1dwpe?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158531842/aire-acondicionado-windfree-24k-btu-frio-calor-ar60h24c1dw-pe?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/158554463/aire-acondicionado-windfree-12k-btu-frio-calor-ar60h12c1dw-pe?exp=so_com",
@@ -1201,7 +1204,7 @@
   "Wong": []
  },
  "heartbeat": "2026-12-30 16",
- "ml_last": 1798663218.1991715,
+ "ml_last": 1798666837.9375846,
  "news": [
   [
    "Oechsle",
@@ -1232,6 +1235,24 @@
    "Aire Acondicionado 24,000 BTUh Bespoke AI WindFree Frio - Calor AR60H24C1DWPE",
    4199.0,
    "https://www.falabella.com.pe/falabella-pe/product/155197480/aire-acondicionado-samsung-24-000-btuh-bespoke-ai-windfree-frio-calor-ar60h24c1dwpe"
+  ],
+  [
+   "Sodimac",
+   "Aire Acondicionado Samsung 24,000 BTUh Bespoke AI WindFree Frio - Calor AR60H24C1DWPE",
+   4199.0,
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/155197480/aire-acondicionado-samsung-24-000-btuh-bespoke-ai-windfree-frio-calor-ar60h24c1dwpe?exp=so_com"
+  ],
+  [
+   "Sodimac",
+   "Aire Acondicionado Samsung 12,000BTUh Bespoke AI WindFree Frio AR60H12C1DWPE",
+   3199.0,
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/155197458/aire-acondicionado-samsung-12-000btuh-bespoke-ai-windfree-frio-ar60h12c1dwpe?exp=so_com"
+  ],
+  [
+   "Sodimac",
+   "Aire Acondicionado Samsung 18,000BTUh Bespoke AI WindFree Frio AR60H18C1DWPE",
+   3499.0,
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/155197474/aire-acondicionado-samsung-18-000btuh-bespoke-ai-windfree-frio-ar60h18c1dwpe?exp=so_com"
   ]
  ],
  "prices": {
