@@ -434,6 +434,7 @@
    "https://www.oechsle.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-1002153014/p",
    "https://www.oechsle.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-1002157214/p",
    "https://www.oechsle.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-1002152915/p",
+   "https://www.oechsle.pe/aire-acondicionado-midea-split-de-18000-btu-inverter-frio-solo-1000761054/p",
    "https://www.oechsle.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1002152943/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-de-14000-btu-inverter-frio-solo-1000761039/p",
@@ -1177,7 +1178,14 @@
  },
  "heartbeat": "2026-12-30 01",
  "ml_last": 1798609219.207023,
- "news": [],
+ "news": [
+  [
+   "Oechsle",
+   "Aire Acondicionado Midea Split De 18000 BTU Inverter Frío Solo",
+   7999.0,
+   "https://www.oechsle.pe/aire-acondicionado-midea-split-de-18000-btu-inverter-frio-solo-1000761054/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
