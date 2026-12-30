@@ -993,8 +993,10 @@
    "https://www.promart.pe/aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-con-wifi-1000978963/p",
    "https://www.promart.pe/aire-acondicionado-mabe-inverter-12000-btu-220v-blanco-mmi12cdbwcc32dc1-1001716991/p",
    "https://www.promart.pe/aire-acondicionado-mabe-split-9000-btu-frio-220v-modelo-mmt09cdbwcc32ec1-1001717181/p",
+   "https://www.promart.pe/aire-acondicionado-mabe-split-9000-btu-solo-frio-eco-mmt09cdbwcc32ec1--blanco-1001717518/p",
    "https://www.promart.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-1001717337/p",
    "https://www.promart.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-1001717157/p",
+   "https://www.promart.pe/aire-acondicionado-midea-split-de-18000-btu-inverter-frio-solo-1000514498/p",
    "https://www.promart.pe/aire-acondicionado-mini-split-pared-mabe-mmt12cdbwccce8-r410a-12000-btu-blanco-158495/p",
    "https://www.promart.pe/aire-acondicionado-mini-split-pared-mabe-mmt18cdbwccce8-r410a-18000-btu-blanco-158494/p",
    "https://www.promart.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1001717217/p",
@@ -1184,6 +1186,18 @@
    "Aire Acondicionado Midea Split De 18000 BTU Inverter Frío Solo",
    7999.0,
    "https://www.oechsle.pe/aire-acondicionado-midea-split-de-18000-btu-inverter-frio-solo-1000761054/p"
+  ],
+  [
+   "Promart",
+   "Aire Acondicionado Mabe Split 9000 BTU Solo Frío ECO MMT09CDBWCC32EC1 Blanco",
+   0,
+   "https://www.promart.pe/aire-acondicionado-mabe-split-9000-btu-solo-frio-eco-mmt09cdbwcc32ec1--blanco-1001717518/p"
+  ],
+  [
+   "Promart",
+   "Aire Acondicionado Split Midea de 18000 BTU Inverter Frío Solo",
+   7999.0,
+   "https://www.promart.pe/aire-acondicionado-midea-split-de-18000-btu-inverter-frio-solo-1000514498/p"
   ]
  ],
  "prices": {
