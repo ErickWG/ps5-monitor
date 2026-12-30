@@ -556,6 +556,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-midea-de-12000-btu-102158255/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-portatil-12000-btu-inverter-101791507/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-samsung-ar40j12d1an-split-12000-btu-102539210/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-samsung-ar40j18d1an-split-18000-btu-102539739/p",
    "https://www.plazavea.com.pe/aire-acondicionado-lg-12-000-btu-artcool-dual-inverter-frio-calor-100927341/p",
    "https://www.plazavea.com.pe/aire-acondicionado-lg-12-000-btu-wifi-frio-calor-inverter-102155140/p",
    "https://www.plazavea.com.pe/aire-acondicionado-lg-12-000-btu-wifi-frio-solo-inverter-101215490/p",
@@ -634,6 +635,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-mcquay-split-on-off-frio-12000-btu-101361531/p",
    "https://www.plazavea.com.pe/aire-acondicionado-mcquay-split-on-off-frio-18000-btu-101361607/p",
    "https://www.plazavea.com.pe/aire-acondicionado-mcquay-split-on-off-frio-24000-btu-101361626/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-102539720/p",
    "https://www.plazavea.com.pe/aire-acondicionado-midea-12000-btu-split-pared-inverter-100927352/p",
    "https://www.plazavea.com.pe/aire-acondicionado-midea-18000-btu-split-pared-inverter-100927358/p",
    "https://www.plazavea.com.pe/aire-acondicionado-midea-18000-btu-split-pared-on-off-100927355/p",
@@ -1181,7 +1183,20 @@
  },
  "heartbeat": "2026-12-30 02",
  "ml_last": 1798612818.2853458,
- "news": [],
+ "news": [
+  [
+   "Plaza Vea",
+   "Aire Acondicionado McQuay Split Pared Serie T 24000 BTU Inverter Frío Solo R32",
+   7999.0,
+   "https://www.plazavea.com.pe/aire-acondicionado-mcquay-split-pared-serie-t-24000-btu-inverter-frio-solo-r32-102539720/p"
+  ],
+  [
+   "Plaza Vea",
+   "Aire Acondicionado INVERTER Samsung AR40J18D1AN Split 18000 BTU",
+   0,
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-samsung-ar40j18d1an-split-18000-btu-102539739/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
