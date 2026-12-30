@@ -550,6 +550,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-9000btu-mmi09cdbwcc32dc1-102302968/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-12000-btu-frio-solo-con-wifi-serie-jl-102539469/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-18000-btu-frio-solo-con-wifi-serie-jl-102539461/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-24000-btu-frio-solo-con-wifi-serie-jl-102539758/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-mabe-220v-12000-btu-mmi12cdbwcc32dc1-blanco-20659556/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-mabe-220v-9000-btu-mmi09cdbwcc32dc1-blanco-20659558/p",
    "https://www.plazavea.com.pe/aire-acondicionado-inverter-mabe-mmi09cdbwcc32dc1-split-de-9000-btu-102539495/p",
@@ -1184,7 +1185,14 @@
  },
  "heartbeat": "2026-12-30 03",
  "ml_last": 1798616419.4690063,
- "news": [],
+ "news": [
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Inverter Daikin 24000 BTU Frío Solo con Wifi Serie JL",
+   0,
+   "https://www.plazavea.com.pe/aire-acondicionado-inverter-daikin-24000-btu-frio-solo-con-wifi-serie-jl-102539758/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
