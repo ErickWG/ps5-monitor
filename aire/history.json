@@ -460,6 +460,7 @@
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32--mmt12cdbwcc32ec1-1002136470/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-1002152993/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-inverter-12000-btu-220v-blanco-1002150669/p",
+   "https://www.oechsle.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-3250690/p",
    "https://www.oechsle.pe/aire-acondicionado-split-sole-solair-022-12000-btu-sole-1002136603/p",
    "https://www.oechsle.pe/aire-acondicionado-split-sole-solair021-de-12000-btu-1002145245/p",
    "https://www.oechsle.pe/aire-acondicionado-split-sole-solair023-18000-btu-1002136617/p"
@@ -1197,7 +1198,14 @@
  },
  "heartbeat": "2026-12-30 16",
  "ml_last": 1798663218.1991715,
- "news": [],
+ "news": [
+  [
+   "Oechsle",
+   "Aire Acondicionado Split Sole 12KBTU Inverter Frio Calor",
+   2399.0,
+   "https://www.oechsle.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-3250690/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
