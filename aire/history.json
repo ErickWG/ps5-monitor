@@ -424,7 +424,9 @@
    "https://www.mercadolibre.com.pe/sole-aire-acondicionado-split-sole-solair021-12000-btu-frio/up/MPEU6432007187",
    "https://www.mercadolibre.com.pe/tosot-10000-btu-aire-acondicionado-portatil-control-remoto/up/MPEU3904836648"
   ],
-  "Metro": [],
+  "Metro": [
+   "https://www.metro.pe/aire-acondicionado-nex-acp09288-f-9000btu-1013962/p"
+  ],
   "Oechsle": [
    "https://www.oechsle.pe/aire-acondicionado-de-pared-mabe-9000-btu-modelo-mmt09cdbwcc32ec1-1002153011/p",
    "https://www.oechsle.pe/aire-acondicionado-efficient-inverter-frio-12-000-btu-electrolux-eaix12f2mdaxw-1002040111/p",
@@ -1195,13 +1197,21 @@
  },
  "heartbeat": "2026-12-30 14",
  "ml_last": 1798656018.4165437,
- "news": [],
+ "news": [
+  [
+   "Metro",
+   "Aire Acondicionado Nex ACP09288-F 9000BTU",
+   1699.0,
+   "https://www.metro.pe/aire-acondicionado-nex-acp09288-f-9000btu-1013962/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-12cpa-dm5-12000-btu-1450w-ecor410a-blanco/": 1600.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-sole-9000-btu-solair011/": 1599.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-split-sole-12000-btu/": 1799.0,
-  "Credivargas:https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p": 1372.0
+  "Credivargas:https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p": 1372.0,
+  "Metro:https://www.metro.pe/aire-acondicionado-nex-acp09288-f-9000btu-1013962/p": 1699.0
  }
 }
