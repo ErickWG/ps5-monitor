@@ -98,6 +98,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/161065658/aire-acondicionado-portatil-sole-12000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/161176514/aire-acondicionado-portatil-sole-12000-btu-solair012",
    "https://www.falabella.com.pe/falabella-pe/product/161274233/aire-acondicionado-split-mabe-12000-btu-220v-r32-mmt12cdbwcc32ec1",
+   "https://www.falabella.com.pe/falabella-pe/product/161354187/aire-acondicionado-split-sole-solair-022-de-12-000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/161354586/aire-acondicionado-split-sole-solair023-18000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/161491257/aire-acondicionado-portatil-sole-solair011-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/161491258/aire-acondicionado-split-sole-18000-btu-solo-frio-solair010v2-blanco-modelo-nuevo",
@@ -1166,8 +1167,15 @@
   "Wong": []
  },
  "heartbeat": "2026-12-29 23",
- "ml_last": 1798602017.737647,
- "news": [],
+ "ml_last": 1798605618.4760022,
+ "news": [
+  [
+   "Falabella",
+   "Aire Acondicionado INVERTER 12000 BTU Split SOLAIR022",
+   7999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/161354187/aire-acondicionado-split-sole-solair-022-de-12-000-btu"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
