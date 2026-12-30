@@ -43,6 +43,7 @@
   "Credivargas": [
    "https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p",
    "https://www.credivargas.pe/aire-acondicionado-24-000-btu-lg-vm242ct-39613/p",
+   "https://www.credivargas.pe/aire-acondicionado-inverter-12-000-btu-electrolux-eaix12f2mdaxw-37058/p",
    "https://www.credivargas.pe/aire-acondicionado-inverter-12-000-btu-lg--vm123ct-/p",
    "https://www.credivargas.pe/aire-acondicionado-inverter-12-000-btu-lg-va122ct-38678/p",
    "https://www.credivargas.pe/aire-acondicionado-inverter-12-000-btu-lg-vm122ct-38677/p",
@@ -1198,6 +1199,12 @@
    "Aire acondicionado Split Inverter Midea, 18000 BTU, Frío, AI EcoMaster Inverter, blanco",
    4999.0,
    "https://www.coolbox.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-100447837-midminisp-of/p"
+  ],
+  [
+   "Credivargas",
+   "AIRE ACONDICIONADO INVERTER 12,000 BTU ELECTROLUX [EAIX12F2MDAXW]",
+   1587.0,
+   "https://www.credivargas.pe/aire-acondicionado-inverter-12-000-btu-electrolux-eaix12f2mdaxw-37058/p"
   ]
  ],
  "prices": {
@@ -1206,6 +1213,7 @@
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-12cpa-dm5-12000-btu-1450w-ecor410a-blanco/": 1600.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-sole-9000-btu-solair011/": 1599.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-split-sole-12000-btu/": 1799.0,
-  "Credivargas:https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p": 1372.0
+  "Credivargas:https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p": 1372.0,
+  "Credivargas:https://www.credivargas.pe/aire-acondicionado-inverter-12-000-btu-electrolux-eaix12f2mdaxw-37058/p": 1587.0
  }
 }
