@@ -82,6 +82,9 @@
    "https://www.falabella.com.pe/falabella-pe/product/143366230/aire-acondicionado-split-inverter-12000-frio-caliente-wi-fi",
    "https://www.falabella.com.pe/falabella-pe/product/149624626/Aire-Acondicionado-Portatil-Inverter-14000btuh-Lp1419ivsm",
    "https://www.falabella.com.pe/falabella-pe/product/153743921/aire-acondicionado-split-18000-btu-on-off",
+   "https://www.falabella.com.pe/falabella-pe/product/155197458/aire-acondicionado-samsung-12-000btuh-bespoke-ai-windfree-frio-ar60h12c1dwpe",
+   "https://www.falabella.com.pe/falabella-pe/product/155197474/aire-acondicionado-samsung-18-000btuh-bespoke-ai-windfree-frio-ar60h18c1dwpe",
+   "https://www.falabella.com.pe/falabella-pe/product/155197480/aire-acondicionado-samsung-24-000-btuh-bespoke-ai-windfree-frio-calor-ar60h24c1dwpe",
    "https://www.falabella.com.pe/falabella-pe/product/157435709/aire-acondicionado-mabe-inverter-9000btu-mmi09cdbwcc32dc1",
    "https://www.falabella.com.pe/falabella-pe/product/157435822/aire-acondicionado-mabe-tradicional-9000btu-mmt09cdbwcc32ec1",
    "https://www.falabella.com.pe/falabella-pe/product/158531841/aire-acondicionado-windfree-18k-btu-frio-calor-ar60h18c1dw-pe",
@@ -1108,6 +1111,7 @@
    "https://www.shopstar.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-16886511/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-18000-btu-wf-in-solo-frio-16886489/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-24000-btu-wf-in-solo-frio-16887063/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-16891266/p",
    "https://www.shopstar.pe/dualcool-aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-1856/p"
   ],
   "Sodimac": [
@@ -1204,6 +1208,30 @@
    "Aire Acondicionado Split Sole 12KBTU Inverter Frio Calor",
    2399.0,
    "https://www.oechsle.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-3250690/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Split Sole 12KBTU Inverter Frio Calor",
+   2399.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-16891266/p"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado 18,000BTUh Bespoke AI WindFree Frio AR60H18C1DWPE",
+   3499.0,
+   "https://www.falabella.com.pe/falabella-pe/product/155197474/aire-acondicionado-samsung-18-000btuh-bespoke-ai-windfree-frio-ar60h18c1dwpe"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado 12,000BTUh Bespoke AI WindFree Frio AR60H12C1DWPE",
+   3199.0,
+   "https://www.falabella.com.pe/falabella-pe/product/155197458/aire-acondicionado-samsung-12-000btuh-bespoke-ai-windfree-frio-ar60h12c1dwpe"
+  ],
+  [
+   "Falabella",
+   "Aire Acondicionado 24,000 BTUh Bespoke AI WindFree Frio - Calor AR60H24C1DWPE",
+   4199.0,
+   "https://www.falabella.com.pe/falabella-pe/product/155197480/aire-acondicionado-samsung-24-000-btuh-bespoke-ai-windfree-frio-calor-ar60h24c1dwpe"
   ]
  ],
  "prices": {
