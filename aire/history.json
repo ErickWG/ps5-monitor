@@ -109,6 +109,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/161491258/aire-acondicionado-split-sole-18000-btu-solo-frio-solair010v2-blanco-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/161548339/aire-acondicionado-split-sole-solair021-de-12000-btu",
    "https://www.falabella.com.pe/falabella-pe/product/161634974/aire-acondicionado-split-sole-12000-btu-solair021",
+   "https://www.falabella.com.pe/falabella-pe/product/161696940/aire-acondicionado-split-lg-dual-inverter-12000-btu-vm123ct-smart-wifi-thinq-solo-frio-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/161821907/aire-acondicionado-sole-split-12000-btu-frio-calor-5-modos-control-remoto-solair021-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/161822415/aire-acondicionado-sole-split-12000-btu-frio-calor-5-modos-control-remoto-solair021-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/161822440/aire-acondicionado-sole-split-12000-btu-frio-calor-5-modos-control-remoto-solair021-modelo-nuevo",
@@ -1192,16 +1193,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-30 12",
+ "heartbeat": "2026-12-30 13",
  "ml_last": 1798652425.6964014,
- "news": [
-  [
-   "LG",
-   "Aire acondicionado DUALCOOL AI 24000 BTU (Función Frío) + Monitor 27\" Gamer UltraGear 300Hz VA24CT27G6B.ESPR",
-   0,
-   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/va24ct27g6b/"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
