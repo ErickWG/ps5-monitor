@@ -35,6 +35,7 @@
   ],
   "Coldimport": [],
   "Coolbox": [
+   "https://www.coolbox.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-100447837-midminisp-of/p",
    "https://www.coolbox.pe/aire-acondicionado-portatil-inverter-lg-dual-frio-14-000-btu-fc-apl0001/p",
    "https://www.coolbox.pe/aire-acondicionado-split-inverter-lg-dualcool-frio-12-000-btu-fc-sku0001/p",
    "https://www.coolbox.pe/aire-acondicionado-split-inverter-lg-dualcool-frio-18-000-btu-fc-alg0002/p"
@@ -1191,7 +1192,14 @@
  },
  "heartbeat": "2026-12-30 11",
  "ml_last": 1798645218.8347278,
- "news": [],
+ "news": [
+  [
+   "Coolbox",
+   "Aire acondicionado Split Inverter Midea, 18000 BTU, Frío, AI EcoMaster Inverter, blanco",
+   4999.0,
+   "https://www.coolbox.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-100447837-midminisp-of/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
