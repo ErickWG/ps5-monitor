@@ -98,6 +98,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/160300153/aire-acondicionado-mabe-split-9000-btu-solo-frio-eco-mmt09cdbwcc32ec1-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
    "https://www.falabella.com.pe/falabella-pe/product/160333689/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
+   "https://www.falabella.com.pe/falabella-pe/product/160333942/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
    "https://www.falabella.com.pe/falabella-pe/product/160334222/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702",
    "https://www.falabella.com.pe/falabella-pe/product/160508584/aire-acondicionado-portatil-lg-lp1419ivsm-de-14000-btu-con-tecnologia-dual-inverter",
    "https://www.falabella.com.pe/falabella-pe/product/160575860/aire-acondicionado-portatil-sole-solair011-blanco",
@@ -1138,6 +1139,7 @@
    "https://www.sodimac.com.pe/sodimac-pe/articulo/159289109/aire-acondicionado-inverter-daikin-12000-btu-frio-solo-con-wifi-serie-jl?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/159298295/aire-acondicionado-12000-btu-blanco?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/160301978/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/160333942/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/160334222/aire-acondicionado-split-refricool-convencional-on-off-12000-btu-220v-blanco-aus-12c63aa7-702?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/160645469/aire-acondicionado-portatil-sole-solair012-de-12000-btu?exp=so_com"
   ],
@@ -1206,7 +1208,7 @@
   ],
   "Wong": []
  },
- "heartbeat": "2026-12-31 06",
+ "heartbeat": "2026-12-31 07",
  "ml_last": 1798717219.2776148,
  "news": [],
  "prices": {
