@@ -840,6 +840,7 @@
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-sole-solair012-12000btu-102443100/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-taurus-ac350-3-en-1-negro/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-tcl-de-12000-btuh-solo-frio-tac-12cpadm4-20469195/p",
+   "https://www.plazavea.com.pe/aire-acondicionado-portatil-w15chpa-15000-btu-frio-u-calor-wurden-102540755/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-y-deshumidificador-kendal-conexion-wifi-kapp-14000btu-101371082/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-y-deshumidificador-kendal-kapp-12000btu-101371065/p",
    "https://www.plazavea.com.pe/aire-acondicionado-portatil-y-deshumidificador-kendal-kapp-7000btu-101371077/p",
@@ -1206,8 +1207,15 @@
   "Wong": []
  },
  "heartbeat": "2026-12-31 02",
- "ml_last": 1798699217.7380168,
- "news": [],
+ "ml_last": 1798702821.1818519,
+ "news": [
+  [
+   "Plaza Vea",
+   "Aire Acondicionado Portátil W15CHPA 15000 BTU Frio u Calor Wurden",
+   0,
+   "https://www.plazavea.com.pe/aire-acondicionado-portatil-w15chpa-15000-btu-frio-u-calor-wurden-102540755/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
