@@ -38,7 +38,8 @@
    "https://www.coolbox.pe/aire-acondicionado-midea-minisplit-inverter-1-5-ton-18000-btu-solo-frio-100447837-midminisp-of/p",
    "https://www.coolbox.pe/aire-acondicionado-portatil-inverter-lg-dual-frio-14-000-btu-fc-apl0001/p",
    "https://www.coolbox.pe/aire-acondicionado-split-inverter-lg-dualcool-frio-12-000-btu-fc-sku0001/p",
-   "https://www.coolbox.pe/aire-acondicionado-split-inverter-lg-dualcool-frio-18-000-btu-fc-alg0002/p"
+   "https://www.coolbox.pe/aire-acondicionado-split-inverter-lg-dualcool-frio-18-000-btu-fc-alg0002/p",
+   "https://www.coolbox.pe/aire-acondicionado-split-inverter-midea-eco-express-mas12c2eis-ca-solo-frio-12000btu-midea12eis-of/p"
   ],
   "Credivargas": [
    "https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p",
@@ -371,7 +372,9 @@
   ],
   "LG": [
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-artcool-inverter/vr122h9/",
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-portatil-inverter/lp1419minib/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-portatil-inverter/lp1419rnc5/",
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-portatil-inverter/lp1419xg8t/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/im122h1/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/im182h1/",
    "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-split-pared-inverter/im242h1/",
@@ -1211,7 +1214,26 @@
  },
  "heartbeat": "2026-12-31 12",
  "ml_last": 1798735215.1150546,
- "news": [],
+ "news": [
+  [
+   "Coolbox",
+   "Aire acondicionado Split Inverter Midea Eco Express MAS12C2EIS-CA, solo frío, 12000 BTU",
+   3999.0,
+   "https://www.coolbox.pe/aire-acondicionado-split-inverter-midea-eco-express-mas12c2eis-ca-solo-frio-12000btu-midea12eis-of/p"
+  ],
+  [
+   "LG",
+   "Aire Acondicionado LG Portátil Inverter 14,000 BTU/h + LG XBOOM Go XG8T Parlantes Bluetooth portátil de grado militar y batería de 15 horas de duración LP1419XG8T.ESPR",
+   0,
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-portatil-inverter/lp1419xg8t/"
+  ],
+  [
+   "LG",
+   "Aire Acondicionado LG Portátil Inverter 14,000 BTU/h + Parlante LG Xboom Mini | Diseño compacto | IP67 | Batería 10h | Negro LP1419MINIB.ESPR",
+   0,
+   "https://www.lg.com/pe/aire-acondicionado-residencial/aire-acondicionado-portatil-inverter/lp1419minib/"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
