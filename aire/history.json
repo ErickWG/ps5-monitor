@@ -80,6 +80,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/139521854/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio",
    "https://www.falabella.com.pe/falabella-pe/product/139521892/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio",
    "https://www.falabella.com.pe/falabella-pe/product/143366230/aire-acondicionado-split-inverter-12000-frio-caliente-wi-fi",
+   "https://www.falabella.com.pe/falabella-pe/product/143366247/aire-acondicionado-portatil-digital-wurden-14000-btu-pe-14chpa-m7w-blanco",
    "https://www.falabella.com.pe/falabella-pe/product/149624626/Aire-Acondicionado-Portatil-Inverter-14000btuh-Lp1419ivsm",
    "https://www.falabella.com.pe/falabella-pe/product/153743921/aire-acondicionado-split-18000-btu-on-off",
    "https://www.falabella.com.pe/falabella-pe/product/155197458/aire-acondicionado-samsung-12-000btuh-bespoke-ai-windfree-frio-ar60h12c1dwpe",
@@ -1123,6 +1124,7 @@
    "https://www.sodimac.com.pe/sodimac-pe/articulo/139521854/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/139521892/DUALCOOL-Aire-Acondicionado-Inverter-12000-BTU-Funcion-solo-frio?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/143366230/aire-acondicionado-split-inverter-12000-frio-caliente-wi-fi?exp=so_com",
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/143366247/aire-acondicionado-portatil-digital-wurden-14000-btu-pe-14chpa-m7w-blanco?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/149624626/Aire-Acondicionado-Portatil-Inverter-14000btuh-Lp1419ivsm?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/153743921/aire-acondicionado-split-18000-btu-on-off?exp=so_com",
    "https://www.sodimac.com.pe/sodimac-pe/articulo/155197458/aire-acondicionado-samsung-12-000btuh-bespoke-ai-windfree-frio-ar60h12c1dwpe?exp=so_com",
@@ -1205,7 +1207,20 @@
  },
  "heartbeat": "2026-12-30 19",
  "ml_last": 1798674018.4945464,
- "news": [],
+ "news": [
+  [
+   "Falabella",
+   "Aire Acondicionado Portátil Digital 14000 BTU PE-14CHPA/M7W Blanco",
+   3499.9,
+   "https://www.falabella.com.pe/falabella-pe/product/143366247/aire-acondicionado-portatil-digital-wurden-14000-btu-pe-14chpa-m7w-blanco"
+  ],
+  [
+   "Sodimac",
+   "Aire Acondicionado Portátil Digital Wurden 14000 BTU PE-14CHPA/M7W Blanco",
+   3499.9,
+   "https://www.sodimac.com.pe/sodimac-pe/articulo/143366247/aire-acondicionado-portatil-digital-wurden-14000-btu-pe-14chpa-m7w-blanco?exp=so_com"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
