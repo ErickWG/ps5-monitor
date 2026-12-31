@@ -164,6 +164,7 @@
    "https://www.falabella.com.pe/falabella-pe/product/162309279/aire-acondicionado-samsung-12000-btu-ecowind-smart-r32-ar40j12d1an-pe-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162309359/aire-acondicionado-samsung-12000-btu-ecowind-smart-r32-ar40j12d1an-pe-modelo-nuevo",
    "https://www.falabella.com.pe/falabella-pe/product/162309369/aire-acondicionado-samsung-12000-btu-ecowind-smart-r32-ar40j12d1an-pe-modelo-nuevo",
+   "https://www.falabella.com.pe/falabella-pe/product/162449276/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor",
    "https://www.falabella.com.pe/falabella-pe/product/80230074/aa-inverter-9000-btu-mmi09cdbw",
    "https://www.falabella.com.pe/falabella-pe/product/80230078/aa-inverter-12000-btu-mmi12cdb",
    "https://www.falabella.com.pe/falabella-pe/product/883579579/aire-acondicionado-portatil-9000-btu-frio-blanco",
@@ -1237,7 +1238,14 @@
  },
  "heartbeat": "2026-12-31 18",
  "ml_last": 1798760414.257407,
- "news": [],
+ "news": [
+  [
+   "Falabella",
+   "Aire Acondicionado Portátil AAP-146FCI 14,000 BTU Frío y Calor",
+   5999.0,
+   "https://www.falabella.com.pe/falabella-pe/product/162449276/aire-acondicionado-portatil-miray-aap-146fci-14-000-btu-frio-y-calor"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
