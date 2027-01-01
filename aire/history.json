@@ -1175,6 +1175,7 @@
    "https://www.shopstar.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-16886511/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-18000-btu-wf-in-solo-frio-16886489/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-24000-btu-wf-in-solo-frio-16887063/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-16689439/p",
    "https://www.shopstar.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-16891266/p",
    "https://www.shopstar.pe/dualcool-aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-1856/p"
   ],
@@ -1271,7 +1272,7 @@
   "Wong": []
  },
  "heartbeat": "2027-01-01 17",
- "ml_last": 1798839612.6783414,
+ "ml_last": 1798843223.670684,
  "news": [
   [
    "Promart",
@@ -1470,6 +1471,12 @@
    "Aire Acondicionado Split Orange On/Off 9000 BTU Solo Frío R410A Wifi Blanco - CS-09-G02",
    1299.0,
    "https://www.promart.pe/aire-acondicionado-split-9000-btu-orange-onoff-wifi-blanco-171911/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Split 12000 Btu Orange On/Off Wifi Blanco",
+   1699.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-16689439/p"
   ]
  ],
  "prices": {
@@ -1480,6 +1487,7 @@
   "Abancay:https://abancay.com.pe/aire-acondicionado-split-sole-12000-btu/": 1799.0,
   "Credivargas:https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p": 1372.0,
   "Promart:https://www.promart.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-171912/p": 1699.0,
-  "Promart:https://www.promart.pe/aire-acondicionado-split-9000-btu-orange-onoff-wifi-blanco-171911/p": 1299.0
+  "Promart:https://www.promart.pe/aire-acondicionado-split-9000-btu-orange-onoff-wifi-blanco-171911/p": 1299.0,
+  "Shopstar:https://www.shopstar.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-16689439/p": 1699.0
  }
 }
