@@ -1175,8 +1175,12 @@
    "https://www.shopstar.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-16886511/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-18000-btu-wf-in-solo-frio-16886489/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-24000-btu-wf-in-solo-frio-16887063/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-inverter-orange-frio-calor-blanco-16689463/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-inverter-orange-frio-calor-negro-16689248/p",
    "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-16689439/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-inverter-orange-frio-calor-blanco-16689503/p",
    "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-inverter-orange-frio-calor-negro-16689323/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-24000-btu-inverter-orange-frio-calor-blanco-16689337/p",
    "https://www.shopstar.pe/aire-acondicionado-split-24000-btu-inverter-orange-frio-calor-negro-16689444/p",
    "https://www.shopstar.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-16891266/p",
    "https://www.shopstar.pe/dualcool-aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-1856/p"
@@ -1275,7 +1279,32 @@
  },
  "heartbeat": "2027-01-01 18",
  "ml_last": 1798843223.670684,
- "news": [],
+ "news": [
+  [
+   "Shopstar",
+   "Aire Acondicionado Split 12000 Btu Inverter Orange Frío/Calor Negro",
+   2399.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-inverter-orange-frio-calor-negro-16689248/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Split 18000 Btu Inverter Orange Frío/Calor Blanco",
+   2799.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-inverter-orange-frio-calor-blanco-16689503/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Split 12000 Btu Inverter Orange Frío/Calor Blanco",
+   2299.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-inverter-orange-frio-calor-blanco-16689463/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Split 24000 Btu Inverter Orange Frío/Calor Blanco",
+   3199.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-24000-btu-inverter-orange-frio-calor-blanco-16689337/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
