@@ -482,6 +482,7 @@
    "https://www.oechsle.pe/aire-acondicionado-samsung-18-000-btu-wf-in-solo-frio-3256066/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-frio-caliente-3256064/p",
    "https://www.oechsle.pe/aire-acondicionado-samsung-24-000-btu-wf-in-solo-frio-3256067/p",
+   "https://www.oechsle.pe/aire-acondicionado-split-18000-btu-orange-on-off-wifi-blanco-1001988041/p",
    "https://www.oechsle.pe/aire-acondicionado-split-lg-dualcool-inverter-12000-btu-vm123ct-blanco-1002147326/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-12000-btu-220v-r32--mmt12cdbwcc32ec1-1002136470/p",
    "https://www.oechsle.pe/aire-acondicionado-split-mabe-9000-btu-solo-frio-220v-eco-r32-blanco-mmt09cdbwcc32ec1-1002152993/p",
@@ -1279,7 +1280,14 @@
  },
  "heartbeat": "2027-01-01 19",
  "ml_last": 1798846815.9615636,
- "news": [],
+ "news": [
+  [
+   "Oechsle",
+   "Aire Acondicionado Split Orange On/Off 18000 BTU Solo Frío R410A Wifi Blanco - CS-18-G02",
+   2099.0,
+   "https://www.oechsle.pe/aire-acondicionado-split-18000-btu-orange-on-off-wifi-blanco-1001988041/p"
+  ]
+ ],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
