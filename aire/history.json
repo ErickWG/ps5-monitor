@@ -471,6 +471,7 @@
    "https://www.oechsle.pe/aire-acondicionado-midea-split-de-18000-btu-inverter-frio-solo-1000761054/p",
    "https://www.oechsle.pe/aire-acondicionado-oster-portatil-12000-btu-3-en-1-frio---calor---deshumidificador-1002152943/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-12000-btu-orange-frio-calor-wifi-blanco-1000953868/p",
+   "https://www.oechsle.pe/aire-acondicionado-portatil-15000-btu-orange-frio-calor-wifi-blanco-1000953871/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-9000-btu-orange-on-off-blanco-1000953867/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-inverter-14000btuh-lp1419ivsm-1001706537/p",
    "https://www.oechsle.pe/aire-acondicionado-portatil-lg-14000-btu-inverter-frio-solo-con-wifi-1002023011/p",
@@ -1175,6 +1176,7 @@
   "Shopstar": [
    "https://www.shopstar.pe/aire-acondicionado-portatil-lg-14-000-btu-inverter-frio-solo-292030-1856-1856/p",
    "https://www.shopstar.pe/aire-acondicionado-portatil-orange-cp-09c2a-on-off-9000-btu-h-blanco-1867968/p",
+   "https://www.shopstar.pe/aire-acondicionado-portatil-orange-cp-12h2a-wifi-frio-calor-12000-btu-h-blanco-1868339/p",
    "https://www.shopstar.pe/aire-acondicionado-portatil-orange-cp-15h2a-wifi-frio-calor-15000-btu-h-blanco-1868307/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-12000-btu-wf-in-frio-caliente-16887307/p",
    "https://www.shopstar.pe/aire-acondicionado-samsung-12000btu-wf-in-solo-frio-16886511/p",
@@ -1284,34 +1286,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2027-01-01 20",
+ "heartbeat": "2027-01-01 21",
  "ml_last": 1798854012.7175386,
- "news": [
-  [
-   "Oechsle",
-   "Aire Acondicionado Portátil Orange 12000 BTU Frío/Calor R410A Wifi Blanco - CP-12H2A",
-   2299.0,
-   "https://www.oechsle.pe/aire-acondicionado-portatil-12000-btu-orange-frio-calor-wifi-blanco-1000953868/p"
-  ],
-  [
-   "Oechsle",
-   "Aire Acondicionado Portátil Orange On/Off 9000 BTU Solo Frío R410A Blanco - CP-09C2A",
-   1599.0,
-   "https://www.oechsle.pe/aire-acondicionado-portatil-9000-btu-orange-on-off-blanco-1000953867/p"
-  ],
-  [
-   "Shopstar",
-   "Aire Acondicionado Portátil Orange CP-15H2A 15000 BTU/h Blanco",
-   2299.0,
-   "https://www.shopstar.pe/aire-acondicionado-portatil-orange-cp-15h2a-wifi-frio-calor-15000-btu-h-blanco-1868307/p"
-  ],
-  [
-   "Shopstar",
-   "Aire Acondicionado Portátil Orange CP-09C2A 9000 BTU/h Blanco",
-   1599.0,
-   "https://www.shopstar.pe/aire-acondicionado-portatil-orange-cp-09c2a-on-off-9000-btu-h-blanco-1867968/p"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
