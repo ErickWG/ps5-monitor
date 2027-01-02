@@ -1181,8 +1181,10 @@
    "https://www.shopstar.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-16689439/p",
    "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-inverter-orange-frio-calor-blanco-16689503/p",
    "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-inverter-orange-frio-calor-negro-16689323/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-orange-on-off-wifi-blanco-16807044/p",
    "https://www.shopstar.pe/aire-acondicionado-split-24000-btu-inverter-orange-frio-calor-blanco-16689337/p",
    "https://www.shopstar.pe/aire-acondicionado-split-24000-btu-inverter-orange-frio-calor-negro-16689444/p",
+   "https://www.shopstar.pe/aire-acondicionado-split-9000-btu-orange-on-off-wifi-blanco-2366292/p",
    "https://www.shopstar.pe/aire-acondicionado-split-sole-12kbtu-inverter-frio-calor-16891266/p",
    "https://www.shopstar.pe/dualcool-aire-acondicionado-lg-split-de-18000-btu-h-inverter-frio-solo-1856/p"
   ],
@@ -1286,6 +1288,18 @@
    "Aire Acondicionado Split Orange On/Off 18000 BTU Solo Frío R410A Wifi Blanco - CS-18-G02",
    2099.0,
    "https://www.oechsle.pe/aire-acondicionado-split-18000-btu-orange-on-off-wifi-blanco-1001988041/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Split 9000 Btu Orange On/Off Wifi Blanco",
+   1299.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-9000-btu-orange-on-off-wifi-blanco-2366292/p"
+  ],
+  [
+   "Shopstar",
+   "Aire Acondicionado Split 18000 Btu Orange On/Off Wifi Blanco",
+   2099.0,
+   "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-orange-on-off-wifi-blanco-16807044/p"
   ]
  ],
  "prices": {
@@ -1297,6 +1311,7 @@
   "Credivargas:https://www.credivargas.pe/aire-acondicionado-12000-btu-sole-3120solair009v2-39593/p": 1372.0,
   "Promart:https://www.promart.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-171912/p": 1699.0,
   "Promart:https://www.promart.pe/aire-acondicionado-split-9000-btu-orange-onoff-wifi-blanco-171911/p": 1299.0,
-  "Shopstar:https://www.shopstar.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-16689439/p": 1699.0
+  "Shopstar:https://www.shopstar.pe/aire-acondicionado-split-12000-btu-orange-on-off-wifi-blanco-16689439/p": 1699.0,
+  "Shopstar:https://www.shopstar.pe/aire-acondicionado-split-9000-btu-orange-on-off-wifi-blanco-2366292/p": 1299.0
  }
 }
