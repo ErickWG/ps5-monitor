@@ -1280,28 +1280,9 @@
   ],
   "Wong": []
  },
- "heartbeat": "2027-01-01 19",
+ "heartbeat": "2027-01-01 20",
  "ml_last": 1798850431.297747,
- "news": [
-  [
-   "Oechsle",
-   "Aire Acondicionado Split Orange On/Off 18000 BTU Solo Frío R410A Wifi Blanco - CS-18-G02",
-   2099.0,
-   "https://www.oechsle.pe/aire-acondicionado-split-18000-btu-orange-on-off-wifi-blanco-1001988041/p"
-  ],
-  [
-   "Shopstar",
-   "Aire Acondicionado Split 9000 Btu Orange On/Off Wifi Blanco",
-   1299.0,
-   "https://www.shopstar.pe/aire-acondicionado-split-9000-btu-orange-on-off-wifi-blanco-2366292/p"
-  ],
-  [
-   "Shopstar",
-   "Aire Acondicionado Split 18000 Btu Orange On/Off Wifi Blanco",
-   2099.0,
-   "https://www.shopstar.pe/aire-acondicionado-split-18000-btu-orange-on-off-wifi-blanco-16807044/p"
-  ]
- ],
+ "news": [],
  "prices": {
   "Abancay:https://abancay.com.pe/aire-acondicionado-mabe-mmt12cdbwccc8-mini-split-12000-btu-blanco/": 1499.0,
   "Abancay:https://abancay.com.pe/aire-acondicionado-portatil-rheem-tac-09cpa-dl5-9000-btu-1090w-ecor410a-blanco/": 1300.0,
